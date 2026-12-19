@@ -1,0 +1,174 @@
+{
+  "algorithm": "SHA-256",
+  "treeSha256": "066b7a9a291c63ef2ab0a7d58c18f1cfb9e49e4b7ef83a5ff0e7c6e579808977",
+  "files": {
+    "README.md": {
+      "bytes": 12099,
+      "sha256": "711f0e2947bcea6fb5c208773349836ee786a7645c45c5ad11300c2e3cb3879a"
+    },
+    "assets/fonts/README.md": {
+      "bytes": 236,
+      "sha256": "2ca84216f8cdce9b33552aa50e8c13b6cb0c0b7bf8574cca761091ea2ceae1a3"
+    },
+    "assets/images/careerbridge-mark.svg": {
+      "bytes": 1141,
+      "sha256": "5c5267c0e438738743fc9aaa6ec96788317f981b592e0ca6ad6abfc48b6757eb"
+    },
+    "assets/images/learning-orbit.svg": {
+      "bytes": 2159,
+      "sha256": "b0fd6ff8627c3cfc78cf7dcf9b80cbbefd954656f6499a49e92f94d51ab3fba2"
+    },
+    "css/components.css": {
+      "bytes": 23238,
+      "sha256": "ece9ce5ee973588032e5ef1071d7f7c27e08dcc189c14974ec3a1e9a4456d1fc"
+    },
+    "css/dashboard.css": {
+      "bytes": 17437,
+      "sha256": "8efce5d5f5fad9e46b50add913f62ba2f695e45154c0cde0dad0ecb75762a997"
+    },
+    "css/pages.css": {
+      "bytes": 19032,
+      "sha256": "e1513af0553c5f96deb13ea47e2b772423581c112cbcf8b13637118bb3dea145"
+    },
+    "css/responsive.css": {
+      "bytes": 13997,
+      "sha256": "b02f2ffd1d5f4a74ae39cd4a2b9cc8939a60e5ac891114c9461aa0d49cfc3709"
+    },
+    "css/rtl.css": {
+      "bytes": 7477,
+      "sha256": "4c6505d9e9e113aac6a2af69f544615663ef11519d20cee816472f4812448e46"
+    },
+    "css/style.css": {
+      "bytes": 27965,
+      "sha256": "22da6065038551c786768acad183eb4ee18833ca5f84c2719f8ac0dff6d8bb9e"
+    },
+    "index.html": {
+      "bytes": 14698,
+      "sha256": "5ebb282444466ec406eb587850a17a5f74723ec77ac38be82c60f43f0bda1157"
+    },
+    "js/admin.js": {
+      "bytes": 47465,
+      "sha256": "1d3c051a5c9d87dfa73c90bfa160d8c07f7fa0c092e4fc2cb62c2fe8df6538e8"
+    },
+    "js/app.js": {
+      "bytes": 26623,
+      "sha256": "a4aecc7b9a7ae36cb9fd42d36e55bea0b4bf671863ed45d90ab5c3a5c0ad730f"
+    },
+    "js/auth-demo.js": {
+      "bytes": 19876,
+      "sha256": "38ac0ace4a7a903f68a84d2863b60716097bb5e8b6df113f1c4f394f2ce4cde7"
+    },
+    "js/courses.js": {
+      "bytes": 5186,
+      "sha256": "abfa664e5bf9c8f3ba7da770c5fd213c047139e8d5880930a953c5dac12f58e8"
+    },
+    "js/cv-builder.js": {
+      "bytes": 21660,
+      "sha256": "a94d12ecb079694b041a57fb0085932e0aebb394e925b7c55010ab48187afc1e"
+    },
+    "js/dashboard.js": {
+      "bytes": 13969,
+      "sha256": "fafa885ee0fc37e9bac9cb7d2a0a3b4090af743f61cff4b198151b8fd8fa733a"
+    },
+    "js/data.js": {
+      "bytes": 31605,
+      "sha256": "7e5ed57d48ab403476d86fc0e4c5100b472af9104f6995888db4628408b6d766"
+    },
+    "js/i18n-app.js": {
+      "bytes": 4775,
+      "sha256": "3304ebfe97257826cb87d456e17696a62245659427e641392153b5a766819553"
+    },
+    "js/i18n-translations.js": {
+      "bytes": 164411,
+      "sha256": "2de284c3d4a9f6037189bb98c8b020546d2dd3a80b3a610a1b58b26164a37469"
+    },
+    "js/i18n.js": {
+      "bytes": 4180,
+      "sha256": "1af00e0435f872b3c86b6bf631fa94d5dc0b2e21142362d740e61be79187febc"
+    },
+    "js/navigation.js": {
+      "bytes": 24569,
+      "sha256": "13a9b9c0c22be41c8a81045f8db7747c40cc54543b5dbf0a094b388ae26002a9"
+    },
+    "js/paths.js": {
+      "bytes": 16713,
+      "sha256": "1173d36d977158c3848fd0597fdb25f3a3f45f6818f64200052b9d30f93be119"
+    },
+    "js/portfolio.js": {
+      "bytes": 32807,
+      "sha256": "af70e7f66003109d67d7e9d5f1c98d1d9c6e1a2fe2d4869db54404829bf3d8bc"
+    },
+    "js/quizzes.js": {
+      "bytes": 38518,
+      "sha256": "2251337305dcbe9be07b401be8e80824a0c0fd6d79455b113183b4f78f1d85dd"
+    },
+    "js/storage.js": {
+      "bytes": 16010,
+      "sha256": "6bd139f8f12b85b5d663bac74ec3eab3c5b82f6db71827334b08e4028d8f0e82"
+    },
+    "js/theme.js": {
+      "bytes": 1027,
+      "sha256": "283a6e8bfd1f5ec4118591222b5b9311dc91a331f18c1b70f81646f22cae1120"
+    },
+    "login.html": {
+      "bytes": 4296,
+      "sha256": "8d9573b2df51e913e15edbbb586ef595aefa9b0cf02b58a926a267f4217966b3"
+    },
+    "onboarding.html": {
+      "bytes": 6991,
+      "sha256": "583ef79b41681c9779dea1a98bb246fe49926dfd42475247938ad0f23a43e019"
+    },
+    "pages/admin.html": {
+      "bytes": 1446,
+      "sha256": "dfa222f34104d45e7213eff73b92e4058d8b6b0a3d9bce75b4cdaec7cfaea9f6"
+    },
+    "pages/courses.html": {
+      "bytes": 3532,
+      "sha256": "f72323986b48e6507eea842dd159c2e8a4f02ada3f166e219cc0e8a1286bac4e"
+    },
+    "pages/cv-builder.html": {
+      "bytes": 1431,
+      "sha256": "9b1ce89093d90c832122bda4dba7594037c2aaf633a41d48d982c3469eb53e6b"
+    },
+    "pages/dashboard.html": {
+      "bytes": 7456,
+      "sha256": "1207dfa9476a73aed8fb7eb5a4dd3e9e231c207dac4e7c1101f8f67f78c853f9"
+    },
+    "pages/instructor.html": {
+      "bytes": 1486,
+      "sha256": "0cdfc0ad983a8df0d91c51f219cc4178d64cad01c460a81944665c175918b0a0"
+    },
+    "pages/lesson.html": {
+      "bytes": 1429,
+      "sha256": "88ef6e33b99bfad6c17c93c792ab2b6eb4f5cd267bf0f975532654b97ff1cc3d"
+    },
+    "pages/path-details.html": {
+      "bytes": 1414,
+      "sha256": "3b5b0c3e9d49b3dc311f54f90e1f17ef89ec359c88d4d5990b12f3a0e7a51c09"
+    },
+    "pages/paths.html": {
+      "bytes": 3623,
+      "sha256": "1f12c2116b652f0f0d2a677d2273ac5ee8958724828639ee5d4cbcbc4641c4d0"
+    },
+    "pages/placement-test.html": {
+      "bytes": 1445,
+      "sha256": "058afff40ef596bb4697ca35c7b047f6f410762c705a66cd9624734846e7d0ae"
+    },
+    "pages/portfolio.html": {
+      "bytes": 1435,
+      "sha256": "f7d92f513a2eabff486de9a9e382903864f96d56496bb7b462c2f5bacdbfa7ff"
+    },
+    "pages/profile.html": {
+      "bytes": 9413,
+      "sha256": "c39f4ffafaa86b9d845a4d59554124ca6d5baeb9a84a5d30380718b9e18e6b02"
+    },
+    "pages/results.html": {
+      "bytes": 1431,
+      "sha256": "d9f83f0fb24cfa8a73d79bbc3d7e86e5b1de866fe8a67ac6220caa5a54126124"
+    },
+    "register.html": {
+      "bytes": 5284,
+      "sha256": "f4071cf8f814ff83f970d8544b9bffe7e3292c9cc71238f9c35844c008f0f624"
+    }
+  }
+}

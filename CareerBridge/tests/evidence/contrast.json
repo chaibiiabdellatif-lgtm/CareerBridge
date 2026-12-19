@@ -1,0 +1,371 @@
+{
+  "method": "WCAG relative-luminance calculations with 101 samples per gradient segment; decorative alpha layers composited in sRGB. Targeted numeric evidence, not a claim of full WCAG conformance.",
+  "gradients": [
+    {
+      "name": "Primary gradient with white text",
+      "stops": [
+        "#0e7490",
+        "#2563eb",
+        "#6d28d9"
+      ],
+      "surface": "#ffffff",
+      "overlay": null,
+      "minimumRatio": 5.17,
+      "worstForeground": "#ffffff",
+      "worstBackground": "#2563eb",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark-theme gradient text",
+      "stops": [
+        "#67e8f9",
+        "#93c5fd",
+        "#c4b5fd"
+      ],
+      "surface": "#070d1d",
+      "overlay": null,
+      "minimumRatio": 10.49,
+      "worstForeground": "#c3b5fd",
+      "worstBackground": "#070d1d",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Blue avatar initials",
+      "stops": [
+        "#1d4ed8",
+        "#0e7490"
+      ],
+      "surface": "#ffffff",
+      "overlay": null,
+      "minimumRatio": 5.36,
+      "worstForeground": "#ffffff",
+      "worstBackground": "#0e7490",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Purple avatar initials",
+      "stops": [
+        "#6d28d9",
+        "#7e22ce"
+      ],
+      "surface": "#ffffff",
+      "overlay": null,
+      "minimumRatio": 6.98,
+      "worstForeground": "#ffffff",
+      "worstBackground": "#7e22ce",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Green avatar initials",
+      "stops": [
+        "#047857",
+        "#0f766e"
+      ],
+      "surface": "#ffffff",
+      "overlay": null,
+      "minimumRatio": 5.47,
+      "worstForeground": "#ffffff",
+      "worstBackground": "#0f766e",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Orange avatar initials",
+      "stops": [
+        "#c2410c",
+        "#a16207"
+      ],
+      "surface": "#ffffff",
+      "overlay": null,
+      "minimumRatio": 4.92,
+      "worstForeground": "#ffffff",
+      "worstBackground": "#a16207",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Floating success icon",
+      "stops": [
+        "#047857",
+        "#0e7490"
+      ],
+      "surface": "#ffffff",
+      "overlay": null,
+      "minimumRatio": 5.36,
+      "worstForeground": "#ffffff",
+      "worstBackground": "#0e7490",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Landing muted text over strongest hero glow",
+      "stops": [
+        "#3478f6"
+      ],
+      "surface": "#f6f8fc",
+      "overlay": null,
+      "minimumRatio": 5.2,
+      "worstForeground": "#4f5f73",
+      "worstBackground": "#dbe6fb",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Landing muted text over strongest dark hero glow",
+      "stops": [
+        "#3478f6"
+      ],
+      "surface": "#070d1d",
+      "overlay": null,
+      "minimumRatio": 7.14,
+      "worstForeground": "#9aaac3",
+      "worstBackground": "#0d1c3b",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Sidebar link over soft gradient and decorative purple overlay",
+      "stops": [
+        "#22d3ee",
+        "#3478f6",
+        "#7c3aed"
+      ],
+      "surface": "#ffffff",
+      "overlay": [
+        "#7c3aed",
+        0.12
+      ],
+      "minimumRatio": 4.75,
+      "worstForeground": "#1d4ed8",
+      "worstBackground": "#e1d3fb",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Sidebar muted text over soft gradient and decorative purple overlay",
+      "stops": [
+        "#22d3ee",
+        "#3478f6",
+        "#7c3aed"
+      ],
+      "surface": "#ffffff",
+      "overlay": [
+        "#7c3aed",
+        0.12
+      ],
+      "minimumRatio": 4.63,
+      "worstForeground": "#4f5f73",
+      "worstBackground": "#e1d3fb",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark sidebar link over soft gradient and decorative overlay",
+      "stops": [
+        "#22d3ee",
+        "#3478f6",
+        "#7c3aed"
+      ],
+      "surface": "#0e1730",
+      "overlay": [
+        "#7c3aed",
+        0.12
+      ],
+      "minimumRatio": 7.23,
+      "worstForeground": "#93c5fd",
+      "worstBackground": "#1d2f5b",
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark sidebar muted text over soft gradient and decorative overlay",
+      "stops": [
+        "#22d3ee",
+        "#3478f6",
+        "#7c3aed"
+      ],
+      "surface": "#0e1730",
+      "overlay": [
+        "#7c3aed",
+        0.12
+      ],
+      "minimumRatio": 5.53,
+      "worstForeground": "#9aaac3",
+      "worstBackground": "#1d2f5b",
+      "required": 4.5,
+      "pass": true
+    }
+  ],
+  "statePairs": [
+    {
+      "name": "Light hover link on white",
+      "foreground": "#1d4ed8",
+      "background": "#ffffff",
+      "ratio": 6.7,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Light hover link on soft blue",
+      "foreground": "#1d4ed8",
+      "background": "#edf4ff",
+      "ratio": 6.06,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Primary button hover with white text",
+      "foreground": "#ffffff",
+      "background": "#1e40af",
+      "ratio": 8.72,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark hover link on dark surface",
+      "foreground": "#93c5fd",
+      "background": "#0e1730",
+      "ratio": 9.84,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark hover link on raised surface",
+      "foreground": "#93c5fd",
+      "background": "#132448",
+      "ratio": 8.48,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Light purple hover on white",
+      "foreground": "#7c3aed",
+      "background": "#ffffff",
+      "ratio": 5.7,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark purple hover on dark surface",
+      "foreground": "#c4b5fd",
+      "background": "#0e1730",
+      "ratio": 9.61,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Light danger text on danger background",
+      "foreground": "#b91c1c",
+      "background": "#fff0f0",
+      "ratio": 5.85,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Light success text on success background",
+      "foreground": "#047857",
+      "background": "#e9f9f2",
+      "ratio": 5.04,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark success text on dark surface",
+      "foreground": "#34d399",
+      "background": "#0e1730",
+      "ratio": 9.23,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark warning text on dark surface",
+      "foreground": "#fbbf24",
+      "background": "#0e1730",
+      "ratio": 10.63,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark danger text on dark surface",
+      "foreground": "#f87171",
+      "background": "#0e1730",
+      "ratio": 6.41,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Light muted text on deepest neutral surface",
+      "foreground": "#4f5f73",
+      "background": "#eef2f7",
+      "ratio": 5.81,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark muted text on raised surface",
+      "foreground": "#9aaac3",
+      "background": "#182642",
+      "ratio": 6.39,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "CV secondary blue on white",
+      "foreground": "#2563eb",
+      "background": "#ffffff",
+      "ratio": 5.17,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "CV contact grey on white",
+      "foreground": "#64748b",
+      "background": "#ffffff",
+      "ratio": 4.76,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Portfolio preview link on white",
+      "foreground": "#1d4ed8",
+      "background": "#ffffff",
+      "ratio": 6.7,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Portfolio preview muted text on white",
+      "foreground": "#5b6b82",
+      "background": "#ffffff",
+      "ratio": 5.43,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Light secondary button text",
+      "foreground": "#111a2e",
+      "background": "#f8fafc",
+      "ratio": 16.57,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "name": "Dark secondary button text",
+      "foreground": "#f1f5ff",
+      "background": "#121e38",
+      "ratio": 15.17,
+      "required": 4.5,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "gradientChecks": 13,
+    "gradientFailures": 0,
+    "statePairChecks": 20,
+    "statePairFailures": 0
+  }
+}

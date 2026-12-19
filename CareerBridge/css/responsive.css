@@ -1,0 +1,246 @@
+/* Responsive behavior, motion preferences and print */
+body { overflow-x: clip; }
+
+@media (max-width: 1200px) {
+  .hero-grid { gap: 34px; }
+  .hero-visual { min-height: 490px; }
+  .float-card-one { right: 0; }
+  .float-card-two { left: 0; }
+  .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cv-workspace { grid-template-columns: minmax(330px, .8fr) minmax(400px, 1.2fr); gap: 18px; }
+  .cv-paper { padding: 30px; }
+  .admin-stat-grid, .grid-4 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+
+@media (max-width: 1024px) {
+  :root { --sidebar: 224px; }
+  .nav-links { gap: 0; }
+  .nav-links a { padding-inline: 9px; }
+  .navbar { gap: 16px; }
+  .hero { padding-top: 54px; }
+  .hero-grid { grid-template-columns: 1fr 1fr; }
+  .hero h1 { font-size: clamp(2.8rem, 5.6vw, 4rem); }
+  .hero-dashboard { transform: none; }
+  .hero-visual { min-height: 450px; }
+  .float-card { padding: 10px; }
+  .float-card-one { top: 30px; }
+  .float-card-two { bottom: 25px; }
+  .path-grid, .testimonial-grid { gap: 15px; }
+  .advantage-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; }
+  .advantage-card:first-child { grid-row: auto; }
+  .advantage-card.wide { grid-column: auto; }
+  .dashboard-grid, .path-detail-grid, .portfolio-layout, .admin-grid { grid-template-columns: minmax(0, 1fr); }
+  .dashboard-column.side { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .path-hero-grid { grid-template-columns: 1fr 270px; gap: 24px; }
+  .lesson-layout { grid-template-columns: 250px minmax(0,1fr); gap: 18px; }
+  .cv-workspace { grid-template-columns: 1fr; }
+  .cv-preview-panel { position: static; }
+  .cv-paper { max-width: 760px; min-height: 0; margin-inline: auto; }
+  .profile-layout { grid-template-columns: 240px minmax(0,1fr); }
+  .submission-layout { grid-template-columns: 1fr; }
+  .submission-list { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+
+@media (max-width: 860px) {
+  .container, .container-wide { width: min(calc(100% - 32px), var(--container)); }
+  .section { padding: 72px 0; }
+  .nav-links, .navbar > .nav-actions .btn:not(.btn-icon) { display: none; }
+  .mobile-toggle { display: inline-flex; }
+  .navbar > .nav-actions { margin-left: auto; }
+  .navbar .brand { margin-right: 0; }
+  .mobile-menu { position: absolute; top: 100%; right: 0; left: 0; padding: 10px 16px 18px; border-bottom: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow-md); }
+  .mobile-menu.open { display: grid; gap: 4px; }
+  .mobile-menu a, .mobile-menu button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 12px; border: 0; border-radius: 9px; background: transparent; color: var(--text-soft); text-align: left; font-size: .86rem; font-weight: 650; }
+  .mobile-menu a:hover, .mobile-menu button:hover { background: var(--surface-2); }
+  .mobile-menu .button-row { margin-top: 8px; }
+  .mobile-menu .btn { display: inline-flex; width: auto; }
+  .hero { padding: 48px 0 64px; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-copy { max-width: 700px; text-align: center; margin-inline: auto; }
+  .hero-lead { margin-inline: auto; }
+  .hero-copy .button-row, .hero-note { justify-content: center; }
+  .hero-visual { width: min(100%, 580px); min-height: 500px; margin-inline: auto; }
+  .hero-dashboard { width: min(90%, 480px); }
+  .trust-inner { flex-direction: column; text-align: center; }
+  .trust-items { justify-content: center; }
+  .path-grid, .testimonial-grid, .steps-grid { grid-template-columns: 1fr; }
+  .path-grid .path-card { min-height: 0; }
+  .step-card { padding: 24px 10px; }
+  .footer-grid { grid-template-columns: 1.5fr repeat(2, 1fr); gap: 30px; }
+  .footer-about { grid-column: span 3; }
+  .auth-layout { grid-template-columns: 1fr; }
+  .auth-panel { display: none; }
+  .auth-main { padding-top: 120px; }
+  .auth-topbar { padding: 20px; }
+  .app-sidebar { width: 258px; transform: translateX(-105%); transition: transform .25s var(--ease); box-shadow: var(--shadow-lg); }
+  .app-body.sidebar-open .app-sidebar { transform: translateX(0); }
+  .app-overlay { position: fixed; z-index: 205; inset: 0; background: rgba(3,8,20,.55); backdrop-filter: blur(3px); }
+  .app-body.sidebar-open .app-overlay { display: block; }
+  .app-topbar { left: 0; height: 68px; padding: 0 18px; }
+  .app-main { margin-left: 0; padding: 92px 18px 36px; }
+  .app-mobile-brand { display: inline-flex; }
+  .app-topbar-title { display: none; }
+  .app-search { width: 42px; min-width: 42px; height: 42px; padding: 0; justify-content: center; }
+  .app-search span, .app-search kbd { display: none; }
+  .app-topbar-actions { margin-left: auto; }
+  .welcome-panel { padding: 26px; }
+  .welcome-progress { padding-right: 0; }
+  .path-hero { padding: 28px; }
+  .path-hero-grid { grid-template-columns: 1fr; }
+  .path-enroll-card { max-width: 420px; }
+  .lesson-layout { grid-template-columns: 1fr; }
+  .lesson-sidebar { position: static; max-height: 360px; }
+  .profile-layout { grid-template-columns: 1fr; }
+  .profile-summary { position: static; }
+  .profile-summary .profile-completion { display: flex; align-items: center; justify-content: center; gap: 24px; }
+  .profile-summary .progress-ring { margin: 0; }
+  .skill-select-grid { grid-template-columns: repeat(2, 1fr); }
+  .cv-toolbar { top: 78px; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 14px; }
+  .container, .container-wide { width: min(calc(100% - 24px), var(--container)); }
+  .section { padding: 58px 0; }
+  .section-sm { padding: 44px 0; }
+  .section-head { margin-bottom: 28px; }
+  .navbar { min-height: 68px; }
+  .brand { font-size: 1.02rem; }
+  .brand img { width: 34px; height: 34px; }
+  .hero { padding-top: 38px; }
+  .hero h1 { font-size: clamp(2.55rem, 12vw, 3.5rem); }
+  .hero-lead { font-size: .96rem; }
+  .hero-copy .button-row { display: grid; grid-template-columns: 1fr; }
+  .hero-copy .btn { width: 100%; }
+  .hero-note { align-items: flex-start; text-align: left; }
+  .hero-visual { min-height: 400px; margin-top: 20px; }
+  .hero-dashboard { width: 96%; padding: 12px; border-radius: 19px; }
+  .hero-dash-body { grid-template-columns: 52px 1fr; gap: 9px; }
+  .hero-mini-sidebar { padding-inline: 4px; }
+  .mini-nav-line { width: 23px; }
+  .mini-nav-line.active { width: 30px; }
+  .hero-stat-grid { gap: 5px; }
+  .hero-mini-stat { padding: 7px; }
+  .hero-bars { height: 65px; gap: 5px; }
+  .float-card { font-size: .65rem; }
+  .float-card .float-icon { width: 28px; height: 28px; }
+  .float-card-one { top: 4px; right: -4px; }
+  .float-card-two { bottom: 2px; left: -4px; }
+  .trust-items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; text-align: left; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .stat-item { padding: 26px 12px; }
+  .stat-item:nth-child(2) { border-right: 0; }
+  .stat-item:nth-child(-n+2) { border-bottom: 1px solid rgba(255,255,255,.1); }
+  .stat-item strong { font-size: 1.65rem; }
+  .advantage-grid { grid-template-columns: 1fr; }
+  .advantage-card:first-child { min-height: 340px; }
+  .cta-panel { padding: 38px 22px; }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-about { grid-column: span 2; }
+  .footer-bottom { flex-direction: column; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-grid .span-2 { grid-column: auto; }
+  .auth-main { padding: 100px 16px 36px; }
+  .auth-form { padding: 20px; }
+  .auth-topbar > .btn span { display: none; }
+  .onboarding-main { width: min(calc(100% - 24px), 850px); margin-top: 30px; }
+  .onboarding-header .container { width: calc(100% - 24px); }
+  .onboarding-header .brand span { display: none; }
+  .onboarding-card { padding: 20px; }
+  .onboarding-step { font-size: .63rem; }
+  .interest-grid { grid-template-columns: 1fr; }
+  .onboarding-actions { flex-wrap: wrap; }
+  .page-heading { align-items: flex-start; flex-direction: column; }
+  .page-heading-actions { width: 100%; flex-wrap: wrap; }
+  .catalog-grid, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .grid-4, .admin-stat-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 11px; }
+  .filter-bar { align-items: stretch; }
+  .filter-bar .select { flex: 1 1 140px; min-width: 0; }
+  .results-toolbar { align-items: flex-start; flex-direction: column; }
+  .welcome-panel { align-items: flex-start; flex-direction: column; padding: 22px; }
+  .welcome-progress { width: 100%; justify-content: flex-start; }
+  .dashboard-column.side { grid-template-columns: 1fr; }
+  .stat-card { padding: 16px; }
+  .stat-card-value strong { font-size: 1.45rem; }
+  .stat-card-top { margin-bottom: 12px; }
+  .dashboard-card { padding: 18px; }
+  .continue-card { grid-template-columns: 1fr; }
+  .continue-card > .path-icon { display: none; }
+  .outcome-grid { grid-template-columns: 1fr; }
+  .path-hero { padding: 22px; }
+  .path-enroll-card { max-width: none; }
+  .lesson-header, .lesson-article { padding: 20px; }
+  .lesson-actions { align-items: stretch; flex-direction: column; }
+  .lesson-actions .btn { width: 100%; }
+  .app-topbar { gap: 8px; padding-inline: 12px; }
+  .app-topbar-actions { gap: 5px; }
+  .app-topbar-actions .theme-label { display: none; }
+  .app-main { padding-inline: 12px; }
+  .app-mobile-brand .brand span { display: none; }
+  .notification-panel { top: 72px; right: 12px; width: calc(100% - 24px); }
+  .modal-backdrop { padding: 12px; }
+  .modal { max-height: 94vh; border-radius: 17px; }
+  .modal-head, .modal-body { padding: 18px; }
+  .modal-footer { padding: 14px 18px; flex-wrap: wrap; }
+  .toast-region { right: 12px; bottom: 12px; width: calc(100% - 24px); }
+  .test-shell { width: calc(100% - 24px); margin-top: 28px; }
+  .skill-select-grid { gap: 10px; }
+  .skill-select-card { padding: 17px 10px; }
+  .test-body { padding: 20px; }
+  .test-progress-head, .test-navigation { padding: 16px 18px; }
+  .test-navigation { flex-wrap: wrap; }
+  .test-navigation .btn { flex: 1; }
+  .results-hero { grid-template-columns: 1fr; padding: 24px; text-align: center; }
+  .results-hero .progress-ring { margin-inline: auto; }
+  .result-breakdown { grid-template-columns: 1fr; }
+  .portfolio-hero { padding: 22px; }
+  .portfolio-identity { align-items: flex-start; flex-direction: column; }
+  .portfolio-section { padding: 18px; }
+  .portfolio-project-footer { align-items: flex-start; flex-direction: column; }
+  .portfolio-preview { padding: 22px; }
+  .cv-toolbar { position: static; align-items: stretch; flex-direction: column; }
+  .cv-toolbar-group { width: 100%; }
+  .cv-toolbar-group .btn { flex: 1; }
+  .cv-workspace { display: block; }
+  .cv-preview-panel { margin-top: 24px; }
+  .cv-paper { padding: 24px 18px; overflow-wrap: anywhere; }
+  .cv-paper.template-compact .cv-header { grid-template-columns: 1fr; }
+  .cv-header h1 { font-size: 24px; }
+  .cv-entry-head { flex-direction: column; gap: 2px; }
+  .submission-list { grid-template-columns: 1fr; }
+  .course-overview-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .audit-row { grid-template-columns: 1fr; gap: 3px; }
+  .compare-tray { left: 12px; right: 12px; bottom: 12px; }
+  .table th, .table td { padding: 12px; }
+}
+
+@media (max-width: 390px) {
+  .grid-4, .admin-stat-grid { grid-template-columns: 1fr; }
+  .skill-select-grid { grid-template-columns: 1fr; }
+  .app-topbar-actions .btn-icon { width: 38px; min-width: 38px; }
+  .float-card small { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  @page { size: A4; margin: 12mm; }
+  html, body { min-height: 0 !important; margin: 0 !important; padding: 0 !important; background: white !important; color: #000 !important; }
+  body { overflow: visible !important; }
+  body[data-page="cv-builder"] * { visibility: hidden !important; }
+  body[data-page="cv-builder"] .app-sidebar, body[data-page="cv-builder"] .app-topbar, body[data-page="cv-builder"] .app-overlay, body[data-page="cv-builder"] .skip-link, body[data-page="cv-builder"] .toast-region, body[data-page="cv-builder"] .modal-backdrop, body[data-page="cv-builder"] .notification-panel { display: none !important; }
+  body[data-page="cv-builder"] .app-main { min-height: 0 !important; margin: 0 !important; padding: 0 !important; }
+  body[data-page="cv-builder"] .app-container { width: 100% !important; max-width: none !important; margin: 0 !important; }
+  /* Remove screen-only editor flow instead of merely hiding it; hidden flow creates blank PDF pages. */
+  body[data-page="cv-builder"] #cv-builder-root > :not(.cv-workspace), body[data-page="cv-builder"] .cv-workspace > .cv-editor, body[data-page="cv-builder"] .cv-preview-panel > :not(#cv-print-area) { display: none !important; }
+  body[data-page="cv-builder"] .cv-workspace, body[data-page="cv-builder"] .cv-preview-panel { display: block !important; position: static !important; margin: 0 !important; padding: 0 !important; }
+  body[data-page="cv-builder"] #cv-print-area, body[data-page="cv-builder"] #cv-print-area * { visibility: visible !important; }
+  body[data-page="cv-builder"] #cv-print-area { position: static !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+  body[data-page="cv-builder"] .cv-paper { width: 100% !important; min-height: 0 !important; max-width: none !important; padding: 0 !important; border: 0 !important; box-shadow: none !important; color: #000 !important; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body[data-page="cv-builder"] .cv-paper h1, body[data-page="cv-builder"] .cv-paper h2, body[data-page="cv-builder"] .cv-paper h3, body[data-page="cv-builder"] .cv-paper p, body[data-page="cv-builder"] .cv-paper .cv-title, body[data-page="cv-builder"] .cv-paper .cv-entry-subtitle { color: #000 !important; }
+  body[data-page="cv-builder"] .cv-section { break-inside: avoid; }
+  body[data-page="cv-builder"] .cv-entry { break-inside: avoid; }
+}

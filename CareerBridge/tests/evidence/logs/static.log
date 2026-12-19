@@ -1,0 +1,12 @@
+{
+  "htmlPages": 16,
+  "htmlPagesWithIssues": 0,
+  "cssFiles": 6,
+  "cssFilesWithErrors": 0,
+  "cssRulesParsed": 1151,
+  "javascriptFiles": 16,
+  "javascriptSyntaxFailures": 0,
+  "placeholderReferences": 0,
+  "runtimeFiles": 42,
+  "runtimeBytes": 660985
+}

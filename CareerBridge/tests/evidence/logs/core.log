@@ -1,0 +1,10 @@
+PASS Landing content, FAQ and global command search
+PASS Simulated login validation, demo fill and session
+PASS Registration, password non-persistence and full onboarding
+PASS Path search, filters, sorting, enrolment and saved persistence
+PASS Path details accordion, syllabus download and course tabs
+PASS Lesson requirements, quiz scoring, completion and reload persistence
+PASS Placement navigation, perfect score, result download, retake and unanswered submit
+PASS Notifications and mobile navigation controls
+
+CORE SUMMARY 8/8 passed

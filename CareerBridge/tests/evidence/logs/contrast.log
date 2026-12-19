@@ -1,0 +1,39 @@
+{
+  "gradientChecks": 13,
+  "gradientFailures": 0,
+  "statePairChecks": 20,
+  "statePairFailures": 0
+}
+PASS Primary gradient with white text 5.17
+PASS Dark-theme gradient text 10.49
+PASS Blue avatar initials 5.36
+PASS Purple avatar initials 6.98
+PASS Green avatar initials 5.47
+PASS Orange avatar initials 4.92
+PASS Floating success icon 5.36
+PASS Landing muted text over strongest hero glow 5.2
+PASS Landing muted text over strongest dark hero glow 7.14
+PASS Sidebar link over soft gradient and decorative purple overlay 4.75
+PASS Sidebar muted text over soft gradient and decorative purple overlay 4.63
+PASS Dark sidebar link over soft gradient and decorative overlay 7.23
+PASS Dark sidebar muted text over soft gradient and decorative overlay 5.53
+PASS Light hover link on white 6.7
+PASS Light hover link on soft blue 6.06
+PASS Primary button hover with white text 8.72
+PASS Dark hover link on dark surface 9.84
+PASS Dark hover link on raised surface 8.48
+PASS Light purple hover on white 5.7
+PASS Dark purple hover on dark surface 9.61
+PASS Light danger text on danger background 5.85
+PASS Light success text on success background 5.04
+PASS Dark success text on dark surface 9.23
+PASS Dark warning text on dark surface 10.63
+PASS Dark danger text on dark surface 6.41
+PASS Light muted text on deepest neutral surface 5.81
+PASS Dark muted text on raised surface 6.39
+PASS CV secondary blue on white 5.17
+PASS CV contact grey on white 4.76
+PASS Portfolio preview link on white 6.7
+PASS Portfolio preview muted text on white 5.43
+PASS Light secondary button text 16.57
+PASS Dark secondary button text 15.17

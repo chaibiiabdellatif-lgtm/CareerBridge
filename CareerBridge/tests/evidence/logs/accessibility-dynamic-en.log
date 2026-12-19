@@ -1,0 +1,40 @@
+LIGHT Mobile public menu violations=0 incomplete=color-contrast:71 errors=0
+DARK Mobile public menu violations=0 incomplete=color-contrast:71 errors=0
+LIGHT Mobile application sidebar violations=0 incomplete=color-contrast:55 errors=0
+DARK Mobile application sidebar violations=0 incomplete=color-contrast:57 errors=0
+LIGHT Login validation errors violations=0 incomplete=color-contrast:11 errors=0
+DARK Login validation errors violations=0 incomplete=color-contrast:11 errors=0
+LIGHT Registration validation errors violations=0 incomplete=color-contrast:12 errors=0
+DARK Registration validation errors violations=0 incomplete=color-contrast:12 errors=0
+LIGHT Onboarding final step and completed indicators violations=0 incomplete=color-contrast:2 errors=0
+DARK Onboarding final step and completed indicators violations=0 incomplete=color-contrast:2 errors=0
+LIGHT Placement selected answer and question navigation violations=0 incomplete=color-contrast:8 errors=0
+DARK Placement selected answer and question navigation violations=0 incomplete=color-contrast:8 errors=0
+LIGHT Lesson quiz feedback and retake state violations=0 incomplete=color-contrast:8 errors=0
+DARK Lesson quiz feedback and retake state violations=0 incomplete=color-contrast:8 errors=0
+LIGHT Portfolio project dialog violations=0 incomplete=color-contrast:35 errors=0
+DARK Portfolio project dialog violations=0 incomplete=color-contrast:35 errors=0
+LIGHT Portfolio public preview dialog violations=0 incomplete=color-contrast:40 errors=0
+DARK Portfolio public preview dialog violations=0 incomplete=color-contrast:41 errors=0
+LIGHT CV compact template and new repeatable fields violations=0 incomplete=color-contrast:16 errors=0
+DARK CV compact template and new repeatable fields violations=0 incomplete=color-contrast:16 errors=0
+LIGHT CV print media layout violations=0 incomplete= errors=0
+DARK CV print media layout violations=0 incomplete= errors=0
+LIGHT Admin users table and add-user dialog violations=0 incomplete=color-contrast:34 errors=0
+DARK Admin users table and add-user dialog violations=0 incomplete=color-contrast:34 errors=0
+LIGHT Admin course management table violations=0 incomplete=color-contrast:8 errors=0
+DARK Admin course management table violations=0 incomplete=color-contrast:8 errors=0
+LIGHT Instructor structured submission review violations=0 incomplete=color-contrast:7 errors=0
+DARK Instructor structured submission review violations=0 incomplete=color-contrast:7 errors=0
+LIGHT Instructor student progress table violations=0 incomplete=color-contrast:13 errors=0
+DARK Instructor student progress table violations=0 incomplete=color-contrast:13 errors=0
+LIGHT Dashboard activity dialog and four-week chart violations=0 incomplete=color-contrast:70 errors=0
+DARK Dashboard activity dialog and four-week chart violations=0 incomplete=color-contrast:72 errors=0
+LIGHT Path accordion, saved control and hover link violations=0 incomplete=color-contrast:43 errors=0
+DARK Path accordion, saved control and hover link violations=0 incomplete=color-contrast:45 errors=0
+LIGHT Global search empty state violations=0 incomplete=color-contrast:73 errors=0
+DARK Global search empty state violations=0 incomplete=color-contrast:75 errors=0
+LIGHT Notifications disclosure violations=0 incomplete=color-contrast:57 errors=0
+DARK Notifications disclosure violations=0 incomplete=color-contrast:59 errors=0
+
+DYNAMIC A11Y SUMMARY scenarios=38 pagesWithIssues=0

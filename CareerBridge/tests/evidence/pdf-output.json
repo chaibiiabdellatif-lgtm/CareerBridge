@@ -1,0 +1,194 @@
+[
+  {
+    "file": "cv-modern.pdf",
+    "language": "en",
+    "template": "modern",
+    "category": "template",
+    "bytes": 30096,
+    "pages": 1,
+    "pageDetails": [
+      {
+        "page": 1,
+        "characters": 1370,
+        "textStart": "Yasmine Benali\nAspiring Front-end Developer\nyasmine@example.com\n+213 555 010 240\nBordj Bou Arréridj, Algeria\nhttps://example.com/\nPROFESSIONAL SUMMARY\nMotivated languages student with growing front-end and professional communication skills."
+      }
+    ],
+    "blankPages": [],
+    "widthPoints": 595.9199829101562,
+    "heightPoints": 842.8800048828125
+  },
+  {
+    "file": "cv-classic.pdf",
+    "language": "en",
+    "template": "classic",
+    "category": "template",
+    "bytes": 28004,
+    "pages": 1,
+    "pageDetails": [
+      {
+        "page": 1,
+        "characters": 1370,
+        "textStart": "Yasmine Benali\nAspiring Front-end Developer\nyasmine@example.com\n+213 555 010 240\nBordj Bou Arréridj, Algeria\nhttps://example.com/\nPROFESSIONAL SUMMARY\nMotivated languages student with growing front-end and professional communication skills."
+      }
+    ],
+    "blankPages": [],
+    "widthPoints": 595.9199829101562,
+    "heightPoints": 842.8800048828125
+  },
+  {
+    "file": "cv-compact.pdf",
+    "language": "en",
+    "template": "compact",
+    "category": "template",
+    "bytes": 30059,
+    "pages": 1,
+    "pageDetails": [
+      {
+        "page": 1,
+        "characters": 1370,
+        "textStart": "Yasmine Benali\nAspiring Front-end Developer\nyasmine@example.com\n+213 555 010 240\nBordj Bou Arréridj, Algeria\nhttps://example.com/\nPROFESSIONAL SUMMARY\nMotivated languages student with growing front-end and professional communication skills."
+      }
+    ],
+    "blankPages": [],
+    "widthPoints": 595.9199829101562,
+    "heightPoints": 842.8800048828125
+  },
+  {
+    "file": "cv-modern-ar.pdf",
+    "language": "ar",
+    "template": "modern",
+    "category": "template",
+    "bytes": 46032,
+    "pages": 1,
+    "pageDetails": [
+      {
+        "page": 1,
+        "characters": 1209,
+        "textStart": "Yasmine Benali\nطموح أمامية واجهات مطور\nyasmine@example.com\n+213 555 010 240الجزائر ،بوعريريج برجhttps://example.com/\nالمهني الملخص\nقرارات وشرح الوصول وسهلة متجاوبة تدريبية مشاريع بناء في خبرة اكتسبت .المهني والتواصل األمامية الواجهات في متن"
+      }
+    ],
+    "blankPages": [],
+    "widthPoints": 595.9199829101562,
+    "heightPoints": 842.8800048828125
+  },
+  {
+    "file": "cv-classic-ar.pdf",
+    "language": "ar",
+    "template": "classic",
+    "category": "template",
+    "bytes": 43819,
+    "pages": 1,
+    "pageDetails": [
+      {
+        "page": 1,
+        "characters": 1209,
+        "textStart": "Yasmine Benali\nطموح أمامية واجهات مطور\nyasmine@example.com\n+213 555 010 240الجزائر ،بوعريريج برجhttps://example.com/\nالمهني الملخص\nقرارات وشرح الوصول وسهلة متجاوبة تدريبية مشاريع بناء في خبرة اكتسبت .المهني والتواصل األمامية الواجهات في متن"
+      }
+    ],
+    "blankPages": [],
+    "widthPoints": 595.9199829101562,
+    "heightPoints": 842.8800048828125
+  },
+  {
+    "file": "cv-compact-ar.pdf",
+    "language": "ar",
+    "template": "compact",
+    "category": "template",
+    "bytes": 45925,
+    "pages": 1,
+    "pageDetails": [
+      {
+        "page": 1,
+        "characters": 1210,
+        "textStart": "Yasmine Benaliطموح أمامية واجهات مطور\nyasmine@example.com\n+213 555 010 240\nالجزائر ،بوعريريج برج\nhttps://example.com/\nالمهني الملخص\n.بوضوح التصميم قرارات وشرح الوصول وسهلة متجاوبة تدريبية مشاريع بناء في خبرة اكتسبت .المهني والتواصل األمامية"
+      }
+    ],
+    "blankPages": [],
+    "widthPoints": 595.9199829101562,
+    "heightPoints": 842.8800048828125
+  },
+  {
+    "file": "cv-qa.pdf",
+    "language": "en",
+    "template": "extended-workflow",
+    "category": "workflow",
+    "bytes": 28389,
+    "pages": 1,
+    "pageDetails": [
+      {
+        "page": 1,
+        "characters": 1382,
+        "textStart": "Yasmine B. Test\nAspiring Front-end Developer\nyasmine@example.com\n+213 555 010 240\nBordj Bou Arréridj, Algeria\nhttps://example.com/\nPROFESSIONAL SUMMARY\nMotivated languages student with growing front-end and professional communication skills"
+      }
+    ],
+    "blankPages": [],
+    "widthPoints": 595.9199829101562,
+    "heightPoints": 842.8800048828125
+  },
+  {
+    "file": "dashboard-print.pdf",
+    "language": "en",
+    "template": "dashboard-control",
+    "category": "dashboard-control",
+    "bytes": 572865,
+    "pages": 4,
+    "pageDetails": [
+      {
+        "page": 1,
+        "characters": 599,
+        "textStart": "All dashboard data is local demonstration content\nExport progress\nEnrolled\n2\nActive career paths\nOverall\n50%\nAverage lesson completion\nCompleted\n6\nLessons finished\nQuizzes\n82%\nAverage demo quiz score\nSATURDAY, DECEMBER 19\nGood to see you, Y"
+      },
+      {
+        "page": 2,
+        "characters": 659,
+        "textStart": "My enrolled paths\n2 paths\nExplore more\nLearning activity\nIllustrative minutes · interactive demo chart\n7 days\n4 weeks\n75\n38\n0\nMon\nTue\nWed\nThu\nFri\nSat\nSun\nContinue your courses\nPick up exactly where you left off\nCourse catalogue\nBeginner\nDev"
+      },
+      {
+        "page": 3,
+        "characters": 960,
+        "textStart": "Development\nBeginner\nWeb Development\nBuild responsive, accessible websites with\nHTML, CSS and vanilla JavaScript—one\npractical release at a time.\n3 modules\n48 hours\n4 of 6 lessons\n67%\nDetails\nContinue\nLanguages\nBeginner\nProfessional English"
+      },
+      {
+        "page": 4,
+        "characters": 688,
+        "textStart": "Completed CSS layout foun…\nWeb Development · Module 2\nToday\nScored 90% on HTML & …\nQuiz result saved locally\nYesterday\nUpdated Accessible La…\nPortfolio · Ready for review\n2 days ago\nEnrolled in Professiona…\nFaculty-independent learning\npath"
+      }
+    ],
+    "blankPages": [],
+    "widthPoints": 595.9199829101562,
+    "heightPoints": 842.8800048828125
+  },
+  {
+    "file": "dashboard-print-ar.pdf",
+    "language": "ar",
+    "template": "dashboard-control",
+    "category": "dashboard-control",
+    "bytes": 586924,
+    "pages": 4,
+    "pageDetails": [
+      {
+        "page": 1,
+        "characters": 525,
+        "textStart": "محلي عرض محتوى التحكم لوحة بيانات جميع\nالتقدم تصدير\nمس ّجل\n2\nالنشطة المهنية المسارات\nاإلجمالي\n50%\nالدروس إكمال متوسط\nمكتمل\n6\nالمنتهية الدروس\nالختبارات\n82%\nالعرض اختبارات درجات متوسط\nديسمبر 19 ،السبت\n.Yasmine\nYasmine ،برؤيتك سعداء\nالصغيرة فا"
+      },
+      {
+        "page": 2,
+        "characters": 582,
+        "textStart": "فيها المسجل مساراتي\nمساران\nالمزيد استكشف\nالتعلمي النشاط\nتجريبي تفاعلي بياني رسم · توضيحية دقائق\nأيام 7أسابيع 4\n75\n38\n0\nاإلثنين\nالثالثاء\nاألربعاء\nالخميس\nالجمعة\nالسبت\nاألحد\nدوراتك متابعة\nتما ًما توقفت حيث من تابع\nالدورات دليل\nمبتدئ\nالتطوير\nمم"
+      },
+      {
+        "page": 3,
+        "characters": 950,
+        "textStart": "التطوير\nمبتدئ\nالويب تطوير\nHTML باستخدام الوصول وسهلة متجاوبة مواقع ِاب\nإصدار مرة كل في—المجرد JavaScriptو CSSو\n.عملي\nوحدات 3ساعة 48\nدروس 6 من 4\n67%\nالتفاصيل\nمتابعة\nاللغات\nمبتدئ\nالمهنية الإنجليزية\nوالعروض و الجتماعات البريد رسائل في بثقة توا"
+      },
+      {
+        "page": 4,
+        "characters": 557,
+        "textStart": "والبني HTML في %90 أحرزت…\nمحل ًيا الختبار نتيجة ُحفظت\nأمس\nهب صفحة مشروع تحديث…\nللمراجعة جاهز · األعمال ملف\nيومين قبل\nال اإلنجليزية في التسجيل…\nالكليات لجميع مفتوح تعلمي مسار\nأيام 5 قبل\nالعمل مكان في التواصل\nأيام 5 قبل · المهنية اإلنجليزية\n8"
+      }
+    ],
+    "blankPages": [],
+    "widthPoints": 595.9199829101562,
+    "heightPoints": 842.8800048828125
+  }
+]

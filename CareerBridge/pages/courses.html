@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse and filter the CareerBridge static course catalogue and track completion.">
+  <meta name="theme-color" content="#0b1633"><title>Course catalogue — CareerBridge</title>
+  <link rel="icon" href="../assets/images/careerbridge-mark.svg" type="image/svg+xml"><script src="../js/theme.js"></script>
+  <script src="../js/i18n.js"></script>
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/dashboard.css"><link rel="stylesheet" href="../css/pages.css"><link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/rtl.css">
+  <script defer src="../js/i18n-translations.js"></script><script defer src="../js/storage.js"></script><script defer src="../js/data.js"></script><script defer src="../js/app.js"></script><script defer src="../js/navigation.js"></script><script defer src="../js/courses.js"></script>
+  <script defer src="../js/i18n-app.js"></script>
+</head>
+<body class="app-body" data-layout="app" data-root="../" data-page="courses">
+  <div id="app-header"></div>
+  <main id="main-content" tabindex="-1" class="app-main"><div class="app-container">
+    <div class="page-heading"><div><span class="eyebrow">Learn through guided practice</span><h1>Course catalogue</h1><p>Every course combines modules, readings, practical work and knowledge checks. Completion indicators update from your actual local activities.</p></div><div class="page-heading-actions"><a class="btn btn-secondary" href="paths.html"><span data-icon="map" data-icon-class="icon-sm"></span>Browse by path</a></div></div>
+    <div class="tabs mb-3" id="course-tabs" role="tablist" aria-label="Course collections"><button class="tab active" role="tab" id="course-tab-all" aria-controls="courses-grid" data-course-tab="all" aria-selected="true">All courses</button><button class="tab" role="tab" id="course-tab-my" aria-controls="courses-grid" data-course-tab="my" aria-selected="false" tabindex="-1">My learning</button><button class="tab" role="tab" id="course-tab-completed" aria-controls="courses-grid" data-course-tab="completed" aria-selected="false" tabindex="-1">Completed</button><button class="tab" role="tab" id="course-tab-saved" aria-controls="courses-grid" data-course-tab="saved" aria-selected="false" tabindex="-1">Saved paths</button></div>
+    <div class="filter-bar"><div class="search-box"><span data-icon="search" data-icon-class="icon-sm"></span><input class="input" id="course-search" type="search" placeholder="Search courses or skills…" aria-label="Search courses"></div><select class="select" id="course-category" aria-label="Filter course category"></select><select class="select" id="course-sort" aria-label="Sort courses"><option value="recommended">Sort: Recommended</option><option value="title">Sort: Title A–Z</option><option value="duration">Sort: Shortest first</option><option value="progress">Sort: My progress</option></select></div>
+    <div class="results-toolbar"><span id="courses-result-count" role="status">Loading courses…</span><span class="tiny muted">Static demo · Progress saved in LocalStorage</span></div>
+    <section class="catalog-grid catalog-layout" id="courses-grid" role="tabpanel" aria-labelledby="course-tab-all" aria-label="Course results"></section>
+  </div></main>
+</body>
+</html>

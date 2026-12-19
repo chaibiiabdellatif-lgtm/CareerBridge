@@ -1,0 +1,142 @@
+[
+  {
+    "template": "modern",
+    "path": "/home/user/qa-screens/cv-modern-ar.pdf",
+    "errors": [],
+    "layout": {
+      "topbar": {
+        "display": "none",
+        "visibility": "hidden",
+        "position": "fixed",
+        "height": 0
+      },
+      "editor": {
+        "display": "none",
+        "visibility": "hidden",
+        "position": "static",
+        "height": 0
+      },
+      "workspace": {
+        "display": "block",
+        "visibility": "hidden",
+        "position": "static",
+        "height": 766.234375
+      },
+      "preview": {
+        "display": "block",
+        "visibility": "hidden",
+        "position": "static",
+        "height": 766.234375
+      },
+      "printArea": {
+        "display": "block",
+        "visibility": "visible",
+        "position": "static",
+        "height": 766.234375
+      },
+      "paper": {
+        "display": "block",
+        "visibility": "visible",
+        "position": "static",
+        "height": 766.234375
+      }
+    },
+    "bytes": 46032
+  },
+  {
+    "template": "classic",
+    "path": "/home/user/qa-screens/cv-classic-ar.pdf",
+    "errors": [],
+    "layout": {
+      "topbar": {
+        "display": "none",
+        "visibility": "hidden",
+        "position": "fixed",
+        "height": 0
+      },
+      "editor": {
+        "display": "none",
+        "visibility": "hidden",
+        "position": "static",
+        "height": 0
+      },
+      "workspace": {
+        "display": "block",
+        "visibility": "hidden",
+        "position": "static",
+        "height": 754.234375
+      },
+      "preview": {
+        "display": "block",
+        "visibility": "hidden",
+        "position": "static",
+        "height": 754.234375
+      },
+      "printArea": {
+        "display": "block",
+        "visibility": "visible",
+        "position": "static",
+        "height": 754.234375
+      },
+      "paper": {
+        "display": "block",
+        "visibility": "visible",
+        "position": "static",
+        "height": 754.234375
+      }
+    },
+    "bytes": 43819
+  },
+  {
+    "template": "compact",
+    "path": "/home/user/qa-screens/cv-compact-ar.pdf",
+    "errors": [],
+    "layout": {
+      "topbar": {
+        "display": "none",
+        "visibility": "hidden",
+        "position": "fixed",
+        "height": 0
+      },
+      "editor": {
+        "display": "none",
+        "visibility": "hidden",
+        "position": "static",
+        "height": 0
+      },
+      "workspace": {
+        "display": "block",
+        "visibility": "hidden",
+        "position": "static",
+        "height": 749.046875
+      },
+      "preview": {
+        "display": "block",
+        "visibility": "hidden",
+        "position": "static",
+        "height": 749.046875
+      },
+      "printArea": {
+        "display": "block",
+        "visibility": "visible",
+        "position": "static",
+        "height": 749.046875
+      },
+      "paper": {
+        "display": "block",
+        "visibility": "visible",
+        "position": "static",
+        "height": 749.046875
+      }
+    },
+    "bytes": 45925
+  },
+  {
+    "template": "dashboard-control",
+    "otherPage": {
+      "topbarDisplay": "flex",
+      "topbarVisibility": "visible",
+      "mainVisibility": "visible"
+    }
+  }
+]

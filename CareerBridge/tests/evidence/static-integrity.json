@@ -1,0 +1,249 @@
+{
+  "html": [
+    {
+      "file": "index.html",
+      "issues": [],
+      "ids": 8,
+      "references": 25
+    },
+    {
+      "file": "login.html",
+      "issues": [],
+      "ids": 7,
+      "references": 19
+    },
+    {
+      "file": "onboarding.html",
+      "issues": [],
+      "ids": 15,
+      "references": 16
+    },
+    {
+      "file": "pages/admin.html",
+      "issues": [],
+      "ids": 3,
+      "references": 16
+    },
+    {
+      "file": "pages/courses.html",
+      "issues": [],
+      "ids": 12,
+      "references": 17
+    },
+    {
+      "file": "pages/cv-builder.html",
+      "issues": [],
+      "ids": 3,
+      "references": 16
+    },
+    {
+      "file": "pages/dashboard.html",
+      "issues": [],
+      "ids": 24,
+      "references": 26
+    },
+    {
+      "file": "pages/instructor.html",
+      "issues": [],
+      "ids": 3,
+      "references": 16
+    },
+    {
+      "file": "pages/lesson.html",
+      "issues": [],
+      "ids": 3,
+      "references": 16
+    },
+    {
+      "file": "pages/path-details.html",
+      "issues": [],
+      "ids": 3,
+      "references": 16
+    },
+    {
+      "file": "pages/paths.html",
+      "issues": [],
+      "ids": 10,
+      "references": 18
+    },
+    {
+      "file": "pages/placement-test.html",
+      "issues": [],
+      "ids": 3,
+      "references": 16
+    },
+    {
+      "file": "pages/portfolio.html",
+      "issues": [],
+      "ids": 3,
+      "references": 16
+    },
+    {
+      "file": "pages/profile.html",
+      "issues": [],
+      "ids": 23,
+      "references": 18
+    },
+    {
+      "file": "pages/results.html",
+      "issues": [],
+      "ids": 3,
+      "references": 16
+    },
+    {
+      "file": "register.html",
+      "issues": [],
+      "ids": 11,
+      "references": 19
+    }
+  ],
+  "css": [
+    {
+      "file": "css/components.css",
+      "rules": 221,
+      "errors": [],
+      "bytes": 23238
+    },
+    {
+      "file": "css/dashboard.css",
+      "rules": 164,
+      "errors": [],
+      "bytes": 17437
+    },
+    {
+      "file": "css/pages.css",
+      "rules": 192,
+      "errors": [],
+      "bytes": 19032
+    },
+    {
+      "file": "css/responsive.css",
+      "rules": 222,
+      "errors": [],
+      "bytes": 13997
+    },
+    {
+      "file": "css/rtl.css",
+      "rules": 82,
+      "errors": [],
+      "bytes": 7477
+    },
+    {
+      "file": "css/style.css",
+      "rules": 270,
+      "errors": [],
+      "bytes": 27965
+    }
+  ],
+  "javascript": [
+    {
+      "file": "js/admin.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 47465
+    },
+    {
+      "file": "js/app.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 26623
+    },
+    {
+      "file": "js/auth-demo.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 19876
+    },
+    {
+      "file": "js/courses.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 5186
+    },
+    {
+      "file": "js/cv-builder.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 21660
+    },
+    {
+      "file": "js/dashboard.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 13969
+    },
+    {
+      "file": "js/data.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 31605
+    },
+    {
+      "file": "js/i18n-app.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 4775
+    },
+    {
+      "file": "js/i18n-translations.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 164411
+    },
+    {
+      "file": "js/i18n.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 4180
+    },
+    {
+      "file": "js/navigation.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 24569
+    },
+    {
+      "file": "js/paths.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 16713
+    },
+    {
+      "file": "js/portfolio.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 32807
+    },
+    {
+      "file": "js/quizzes.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 38518
+    },
+    {
+      "file": "js/storage.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 16010
+    },
+    {
+      "file": "js/theme.js",
+      "syntaxPass": true,
+      "errors": "",
+      "bytes": 1027
+    }
+  ],
+  "placeholders": [],
+  "summary": {
+    "htmlPages": 16,
+    "htmlPagesWithIssues": 0,
+    "cssFiles": 6,
+    "cssFilesWithErrors": 0,
+    "cssRulesParsed": 1151,
+    "javascriptFiles": 16,
+    "javascriptSyntaxFailures": 0,
+    "placeholderReferences": 0,
+    "runtimeFiles": 42,
+    "runtimeBytes": 660985
+  }
+}

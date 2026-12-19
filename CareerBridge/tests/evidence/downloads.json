@@ -1,0 +1,102 @@
+{
+  "summary": [
+    {
+      "lang": "en",
+      "name": "syllabus",
+      "filename": "web-development-syllabus-demo.txt",
+      "bytes": 1451
+    },
+    {
+      "lang": "en",
+      "name": "result",
+      "filename": "careerbridge-english-demo-result.txt",
+      "bytes": 367
+    },
+    {
+      "lang": "en",
+      "name": "progress CSV",
+      "filename": "careerbridge-progress-demo.csv",
+      "bytes": 166
+    },
+    {
+      "lang": "en",
+      "name": "profile JSON",
+      "filename": "careerbridge-local-demo-data.json",
+      "bytes": 13017
+    },
+    {
+      "lang": "en",
+      "name": "portfolio JSON",
+      "filename": "careerbridge-portfolio-demo.json",
+      "bytes": 3304
+    },
+    {
+      "lang": "en",
+      "name": "admin CSV",
+      "filename": "careerbridge-admin-users-demo.csv",
+      "bytes": 533
+    },
+    {
+      "lang": "en",
+      "name": "activity JSON",
+      "filename": "careerbridge-admin-activity-demo.json",
+      "bytes": 570
+    },
+    {
+      "lang": "en",
+      "name": "instructor JSON",
+      "filename": "careerbridge-instructor-feedback-demo.json",
+      "bytes": 1851
+    },
+    {
+      "lang": "ar",
+      "name": "syllabus",
+      "filename": "web-development-syllabus-demo.txt",
+      "bytes": 2183
+    },
+    {
+      "lang": "ar",
+      "name": "result",
+      "filename": "careerbridge-english-demo-result.txt",
+      "bytes": 538
+    },
+    {
+      "lang": "ar",
+      "name": "progress CSV",
+      "filename": "careerbridge-progress-demo.csv",
+      "bytes": 251
+    },
+    {
+      "lang": "ar",
+      "name": "profile JSON",
+      "filename": "careerbridge-local-demo-data.json",
+      "bytes": 13017
+    },
+    {
+      "lang": "ar",
+      "name": "portfolio JSON",
+      "filename": "careerbridge-portfolio-demo.json",
+      "bytes": 3304
+    },
+    {
+      "lang": "ar",
+      "name": "admin CSV",
+      "filename": "careerbridge-admin-users-demo.csv",
+      "bytes": 643
+    },
+    {
+      "lang": "ar",
+      "name": "activity JSON",
+      "filename": "careerbridge-admin-activity-demo.json",
+      "bytes": 570
+    },
+    {
+      "lang": "ar",
+      "name": "instructor JSON",
+      "filename": "careerbridge-instructor-feedback-demo.json",
+      "bytes": 1851
+    }
+  ],
+  "passes": 16,
+  "failures": 0
+}

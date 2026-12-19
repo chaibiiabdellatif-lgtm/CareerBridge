@@ -1,0 +1,26 @@
+{
+  "errors": [],
+  "scenarios": [
+    {
+      "skill": "English",
+      "url": "http://127.0.0.1:8080/pages/results.html?assessment=assessment-1797642920743",
+      "title": "نتائج الإنجليزية — CareerBridge"
+    },
+    {
+      "skill": "Programming",
+      "url": "http://127.0.0.1:8080/pages/results.html?assessment=assessment-1797642925576",
+      "title": "نتائج البرمجة — CareerBridge"
+    },
+    {
+      "skill": "Digital Literacy",
+      "url": "http://127.0.0.1:8080/pages/results.html?assessment=assessment-1797642930294",
+      "title": "نتائج المحو الأمية الرقمية — CareerBridge"
+    },
+    {
+      "skill": "Marketing",
+      "url": "http://127.0.0.1:8080/pages/results.html?assessment=assessment-1797642935144",
+      "title": "نتائج التسويق — CareerBridge"
+    }
+  ],
+  "remaining": []
+}

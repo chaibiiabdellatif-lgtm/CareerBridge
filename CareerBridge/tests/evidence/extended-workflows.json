@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Portfolio project CRUD, preview, visibility, skills, certificates and about",
+    "pass": true
+  },
+  {
+    "name": "CV live preview, templates, repeatable sections, persistence and print output",
+    "pass": true
+  },
+  {
+    "name": "Profile editing, preferences, export and full reset",
+    "pass": true
+  },
+  {
+    "name": "Admin user CRUD, content publishing, custom records, activity and export",
+    "pass": true
+  },
+  {
+    "name": "Instructor rubric feedback, persistence, student filters and submission navigation",
+    "pass": true
+  }
+]

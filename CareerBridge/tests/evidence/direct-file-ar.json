@@ -1,0 +1,258 @@
+[
+  {
+    "route": "index.html",
+    "errors": [],
+    "info": {
+      "title": "CareerBridge — شهادتك الجامعية نقطة بداية",
+      "text": 3534,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "login.html",
+    "errors": [],
+    "info": {
+      "title": "تسجيل الدخول — CareerBridge",
+      "text": 657,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "register.html",
+    "errors": [],
+    "info": {
+      "title": "أنشئ ملفك التجريبي — CareerBridge",
+      "text": 772,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "onboarding.html",
+    "errors": [],
+    "info": {
+      "title": "تهيئة الطالب — CareerBridge",
+      "text": 463,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/dashboard.html",
+    "errors": [],
+    "info": {
+      "title": "لوحة تحكم الطالب — CareerBridge",
+      "text": 2601,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/paths.html",
+    "errors": [],
+    "info": {
+      "title": "المسارات المهنية — CareerBridge",
+      "text": 2068,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/path-details.html?id=web-development",
+    "errors": [],
+    "info": {
+      "title": "تطوير الويب — CareerBridge",
+      "text": 2098,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/courses.html",
+    "errors": [],
+    "info": {
+      "title": "دليل الدورات — CareerBridge",
+      "text": 2059,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/lesson.html?path=web-development",
+    "errors": [],
+    "info": {
+      "title": "DOM والأحداث — تطوير الويب — CareerBridge",
+      "text": 2532,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/placement-test.html",
+    "errors": [],
+    "info": {
+      "title": "تقييم المهارات — CareerBridge",
+      "text": 629,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/results.html",
+    "errors": [],
+    "info": {
+      "title": "نتائج التقييم — CareerBridge",
+      "text": 123,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/portfolio.html",
+    "errors": [],
+    "info": {
+      "title": "ملف أعمالي — CareerBridge",
+      "text": 1874,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/cv-builder.html",
+    "errors": [],
+    "info": {
+      "title": "منشئ السيرة الذاتية — CareerBridge",
+      "text": 2560,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/profile.html",
+    "errors": [],
+    "info": {
+      "title": "الملف الشخصي والإعدادات — CareerBridge",
+      "text": 1635,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/admin.html",
+    "errors": [],
+    "info": {
+      "title": "عرض الإدارة — CareerBridge",
+      "text": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/instructor.html",
+    "errors": [],
+    "info": {
+      "title": "عرض المدرب — CareerBridge",
+      "text": 1470,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  }
+]

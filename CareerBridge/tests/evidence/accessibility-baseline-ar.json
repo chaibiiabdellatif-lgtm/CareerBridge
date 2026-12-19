@@ -1,0 +1,194 @@
+[
+  {
+    "theme": "light",
+    "route": "index.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "login.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "register.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "onboarding.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/dashboard.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/paths.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/path-details.html?id=web-development",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/courses.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/lesson.html?path=web-development",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/placement-test.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/results.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/portfolio.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/cv-builder.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/profile.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/admin.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "route": "pages/instructor.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "index.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "login.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "register.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "onboarding.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/dashboard.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/paths.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/path-details.html?id=web-development",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/courses.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/lesson.html?path=web-development",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/placement-test.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/results.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/portfolio.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/cv-builder.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/profile.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/admin.html",
+    "animationsDisabled": true,
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "route": "pages/instructor.html",
+    "animationsDisabled": true,
+    "violations": []
+  }
+]

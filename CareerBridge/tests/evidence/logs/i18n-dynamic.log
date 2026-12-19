@@ -1,0 +1,17 @@
+PASS scenario public mobile and authentication
+PASS scenario login validation and demo fill
+PASS scenario registration validation and strength
+PASS scenario onboarding steps and skip dialog
+PASS scenario dashboard search notifications charts and activity
+PASS scenario path filters enrolment and details dialogs
+PASS scenario course tabs and empty filters
+PASS scenario lesson validation feedback and completion
+PASS scenario portfolio dialogs preview and privacy
+PASS scenario CV repeatable fields templates validation and print
+PASS scenario profile save preferences export and reset
+PASS scenario admin tabs users content and activity
+PASS scenario instructor progress submissions and feedback
+PASS scenario invalid route and result recovery
+
+SUMMARY scenarioErrors=0 browserErrors=0 remainingUnique=0
+

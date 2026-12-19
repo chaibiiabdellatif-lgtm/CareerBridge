@@ -1,0 +1,8 @@
+PASS RTL page with LTR seed values in every free-text/contact editor
+PASS Explicit contact directions and automatic free-text directions
+PASS Arabic free-text input switches to RTL without changing its value
+PASS Literal English learner values remain verbatim and return to LTR
+PASS Contact values stay LTR and verbatim
+PASS Complete education range is explicitly LTR and ordered start to end
+PASS Fresh mobile reload has no document or editor overflow
+CV BIDI SUMMARY passes=7 failures=0 errors=0

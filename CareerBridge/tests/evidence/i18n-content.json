@@ -1,0 +1,426 @@
+{
+  "routes": [
+    {
+      "route": "index.html",
+      "candidates": 24,
+      "remaining": 0
+    },
+    {
+      "route": "login.html",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "register.html",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "onboarding.html",
+      "candidates": 3,
+      "remaining": 0
+    },
+    {
+      "route": "pages/dashboard.html",
+      "candidates": 11,
+      "remaining": 0
+    },
+    {
+      "route": "pages/paths.html",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/courses.html",
+      "candidates": 5,
+      "remaining": 0
+    },
+    {
+      "route": "pages/placement-test.html",
+      "candidates": 5,
+      "remaining": 0
+    },
+    {
+      "route": "pages/results.html",
+      "candidates": 3,
+      "remaining": 0
+    },
+    {
+      "route": "pages/portfolio.html",
+      "candidates": 17,
+      "remaining": 0
+    },
+    {
+      "route": "pages/cv-builder.html",
+      "candidates": 20,
+      "remaining": 0
+    },
+    {
+      "route": "pages/profile.html",
+      "candidates": 8,
+      "remaining": 0
+    },
+    {
+      "route": "pages/admin.html",
+      "candidates": 13,
+      "remaining": 0
+    },
+    {
+      "route": "pages/instructor.html",
+      "candidates": 9,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=web-development",
+      "candidates": 17,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=web-development&lesson=web-development-m1-l1",
+      "candidates": 27,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=web-development&lesson=web-development-m1-l2",
+      "candidates": 28,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=web-development&lesson=web-development-m2-l1",
+      "candidates": 27,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=web-development&lesson=web-development-m2-l2",
+      "candidates": 21,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=web-development&lesson=web-development-m3-l1",
+      "candidates": 26,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=web-development&lesson=web-development-m3-l2",
+      "candidates": 23,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=data-analysis",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=data-analysis&lesson=data-analysis-m1-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=data-analysis&lesson=data-analysis-m1-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=data-analysis&lesson=data-analysis-m2-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=data-analysis&lesson=data-analysis-m2-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=data-analysis&lesson=data-analysis-m3-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=data-analysis&lesson=data-analysis-m3-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=digital-marketing",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=digital-marketing&lesson=digital-marketing-m1-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=digital-marketing&lesson=digital-marketing-m1-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=digital-marketing&lesson=digital-marketing-m2-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=digital-marketing&lesson=digital-marketing-m2-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=digital-marketing&lesson=digital-marketing-m3-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=digital-marketing&lesson=digital-marketing-m3-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=translation",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=translation&lesson=translation-m1-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=translation&lesson=translation-m1-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=translation&lesson=translation-m2-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=translation&lesson=translation-m2-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=translation&lesson=translation-m3-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=translation&lesson=translation-m3-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=professional-english",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=professional-english&lesson=professional-english-m1-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=professional-english&lesson=professional-english-m1-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=professional-english&lesson=professional-english-m2-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=professional-english&lesson=professional-english-m2-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=professional-english&lesson=professional-english-m3-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=professional-english&lesson=professional-english-m3-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=ui-ux-design",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=ui-ux-design&lesson=ui-ux-design-m1-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=ui-ux-design&lesson=ui-ux-design-m1-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=ui-ux-design&lesson=ui-ux-design-m2-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=ui-ux-design&lesson=ui-ux-design-m2-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=ui-ux-design&lesson=ui-ux-design-m3-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=ui-ux-design&lesson=ui-ux-design-m3-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=project-management",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=project-management&lesson=project-management-m1-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=project-management&lesson=project-management-m1-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=project-management&lesson=project-management-m2-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=project-management&lesson=project-management-m2-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=project-management&lesson=project-management-m3-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=project-management&lesson=project-management-m3-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=human-resources",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=human-resources&lesson=human-resources-m1-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=human-resources&lesson=human-resources-m1-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=human-resources&lesson=human-resources-m2-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=human-resources&lesson=human-resources-m2-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=human-resources&lesson=human-resources-m3-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=human-resources&lesson=human-resources-m3-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=it-support",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=it-support&lesson=it-support-m1-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=it-support&lesson=it-support-m1-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=it-support&lesson=it-support-m2-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=it-support&lesson=it-support-m2-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=it-support&lesson=it-support-m3-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=it-support&lesson=it-support-m3-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/path-details.html?id=business-administration",
+      "candidates": 6,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=business-administration&lesson=business-administration-m1-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=business-administration&lesson=business-administration-m1-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=business-administration&lesson=business-administration-m2-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=business-administration&lesson=business-administration-m2-l2",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=business-administration&lesson=business-administration-m3-l1",
+      "candidates": 4,
+      "remaining": 0
+    },
+    {
+      "route": "pages/lesson.html?path=business-administration&lesson=business-administration-m3-l2",
+      "candidates": 4,
+      "remaining": 0
+    }
+  ],
+  "errors": [],
+  "remaining": []
+}

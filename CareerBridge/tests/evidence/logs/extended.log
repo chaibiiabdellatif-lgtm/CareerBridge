@@ -1,0 +1,7 @@
+PASS Portfolio project CRUD, preview, visibility, skills, certificates and about
+PASS CV live preview, templates, repeatable sections, persistence and print output
+PASS Profile editing, preferences, export and full reset
+PASS Admin user CRUD, content publishing, custom records, activity and export
+PASS Instructor rubric feedback, persistence, student filters and submission navigation
+
+EXTENDED SUMMARY 5/5 passed

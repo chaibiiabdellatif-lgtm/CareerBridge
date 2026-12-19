@@ -1,0 +1,146 @@
+{
+  "project": "CareerBridge",
+  "verificationDate": "2026-12-18",
+  "runtime": {
+    "files": 42,
+    "bytes": 660985,
+    "treeSha256": "066b7a9a291c63ef2ab0a7d58c18f1cfb9e49e4b7ef83a5ff0e7c6e579808977",
+    "dependencies": [],
+    "buildStep": false
+  },
+  "environment": {
+    "browser": "Chromium 161.0.8219.4",
+    "automation": "Playwright 1.66.1",
+    "platform": "Linux x64",
+    "desktopViewport": [
+      1440,
+      1000
+    ],
+    "mobileViewport": [
+      390,
+      844
+    ]
+  },
+  "results": {
+    "workflowGroups": {
+      "core": "8/8",
+      "extended": "5/5",
+      "release": "8/8"
+    },
+    "smoke": {
+      "routes": 16,
+      "links": 52,
+      "routesWithIssues": 0
+    },
+    "directFileRoutes": {
+      "en": 16,
+      "ar": 16
+    },
+    "bilingual": {
+      "persistence": "50/50",
+      "contentRoutes": 84,
+      "contentRemainingUnique": 0,
+      "mainRoutes": 16,
+      "mainRemainingUnique": 0,
+      "mainOverflow": 0,
+      "dynamicScenarios": 14,
+      "assessmentSkills": 4,
+      "downloadFiles": 16,
+      "downloadActionsPerLanguage": 8,
+      "cvBidiChecks": "7/7",
+      "effectiveTranslationLookups": 1555,
+      "duplicateTranslationEntries": 0
+    },
+    "static": {
+      "htmlPages": 16,
+      "htmlPagesWithIssues": 0,
+      "cssFiles": 6,
+      "cssFilesWithErrors": 0,
+      "cssRulesParsed": 1151,
+      "javascriptFiles": 16,
+      "javascriptSyntaxFailures": 0,
+      "placeholderReferences": 0,
+      "runtimeFiles": 42,
+      "runtimeBytes": 660985
+    },
+    "baselineAxe": {
+      "scans": 64,
+      "violations": 0,
+      "animationsDisabledForSettledStyles": true
+    },
+    "dynamicAxe": {
+      "scans": 76,
+      "violations": 0,
+      "browserErrors": 0
+    },
+    "printAxe": {
+      "scans": 4,
+      "violations": 0,
+      "incomplete": 0
+    },
+    "targetedContrast": {
+      "gradientChecks": 13,
+      "gradientFailures": 0,
+      "statePairChecks": 20,
+      "statePairFailures": 0
+    },
+    "pdfFiles": [
+      {
+        "file": "cv-modern.pdf",
+        "pages": 1,
+        "blankPages": []
+      },
+      {
+        "file": "cv-classic.pdf",
+        "pages": 1,
+        "blankPages": []
+      },
+      {
+        "file": "cv-compact.pdf",
+        "pages": 1,
+        "blankPages": []
+      },
+      {
+        "file": "cv-modern-ar.pdf",
+        "pages": 1,
+        "blankPages": []
+      },
+      {
+        "file": "cv-classic-ar.pdf",
+        "pages": 1,
+        "blankPages": []
+      },
+      {
+        "file": "cv-compact-ar.pdf",
+        "pages": 1,
+        "blankPages": []
+      },
+      {
+        "file": "cv-qa.pdf",
+        "pages": 1,
+        "blankPages": []
+      },
+      {
+        "file": "dashboard-print.pdf",
+        "pages": 4,
+        "blankPages": []
+      },
+      {
+        "file": "dashboard-print-ar.pdf",
+        "pages": 4,
+        "blankPages": []
+      }
+    ],
+    "visualReview": {
+      "curatedScreenshots": 26,
+      "cvTemplateLanguageRenders": 6
+    }
+  },
+  "limitations": [
+    "Chromium executed; Edge, Firefox, Safari and VS Code Live Server were not separately executed.",
+    "Full workflows ran over static HTTP; direct-file checks covered all routes and theme persistence in both languages.",
+    "Automated accessibility and targeted contrast samples are not exhaustive WCAG conformance proof; no screen-reader test was performed.",
+    "Translation audits use a curated allowlist and curated visual/grammatical review, not native-language certification.",
+    "The native browser print dialog was not manually operated; PDFs were generated through Chromium print media."
+  ]
+}

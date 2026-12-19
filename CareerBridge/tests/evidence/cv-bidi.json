@@ -1,0 +1,12 @@
+{
+  "passes": [
+    "RTL page with LTR seed values in every free-text/contact editor",
+    "Explicit contact directions and automatic free-text directions",
+    "Arabic free-text input switches to RTL without changing its value",
+    "Literal English learner values remain verbatim and return to LTR",
+    "Contact values stay LTR and verbatim",
+    "Complete education range is explicitly LTR and ordered start to end",
+    "Fresh mobile reload has no document or editor overflow"
+  ],
+  "errors": []
+}

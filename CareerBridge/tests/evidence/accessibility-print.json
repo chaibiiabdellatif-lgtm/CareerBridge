@@ -1,0 +1,34 @@
+[
+  {
+    "language": "en",
+    "theme": "light",
+    "scenario": "CV print media layout",
+    "violations": [],
+    "incomplete": [],
+    "errors": []
+  },
+  {
+    "language": "en",
+    "theme": "dark",
+    "scenario": "CV print media layout",
+    "violations": [],
+    "incomplete": [],
+    "errors": []
+  },
+  {
+    "language": "ar",
+    "theme": "light",
+    "scenario": "CV print media layout",
+    "violations": [],
+    "incomplete": [],
+    "errors": []
+  },
+  {
+    "language": "ar",
+    "theme": "dark",
+    "scenario": "CV print media layout",
+    "violations": [],
+    "incomplete": [],
+    "errors": []
+  }
+]

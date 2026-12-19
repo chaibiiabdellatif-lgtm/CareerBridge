@@ -1,0 +1,1026 @@
+{
+  "results": [
+    {
+      "route": "index.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "CareerBridge — Your degree is a starting point",
+        "h1": [
+          "Your degree is a starting point. Not a boundary."
+        ],
+        "textLength": 4225,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/index.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/index.html#how-it-works",
+        "http://127.0.0.1:8080/index.html#advantages",
+        "http://127.0.0.1:8080/login.html",
+        "http://127.0.0.1:8080/register.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/index.html#how-it-works",
+        "http://127.0.0.1:8080/index.html#advantages",
+        "http://127.0.0.1:8080/login.html",
+        "http://127.0.0.1:8080/register.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/path-details.html?id=data-analysis",
+        "http://127.0.0.1:8080/pages/path-details.html?id=data-analysis",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/onboarding.html",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/register.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/register.html",
+        "http://127.0.0.1:8080/onboarding.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/index.html#how-it-works",
+        "http://127.0.0.1:8080/index.html#faq",
+        "http://127.0.0.1:8080/README.md",
+        "http://127.0.0.1:8080/pages/admin.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 4176
+      }
+    },
+    {
+      "route": "login.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Log in — CareerBridge",
+        "h1": [
+          "One profile.Many possible futures."
+        ],
+        "textLength": 685,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/login.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/register.html",
+        "http://127.0.0.1:8080/pages/dashboard.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 463
+      }
+    },
+    {
+      "route": "register.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Create your demo profile — CareerBridge",
+        "h1": [
+          "Your background is context.Your ambition is direction."
+        ],
+        "textLength": 939,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/register.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/login.html",
+        "http://127.0.0.1:8080/pages/dashboard.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 691
+      }
+    },
+    {
+      "route": "onboarding.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Student onboarding — CareerBridge",
+        "h1": [
+          "Let’s personalise your journey"
+        ],
+        "textLength": 632,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/onboarding.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/index.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 632
+      }
+    },
+    {
+      "route": "pages/dashboard.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Student dashboard — CareerBridge",
+        "h1": [
+          "Good to see you, Yasmine."
+        ],
+        "textLength": 2927,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/dashboard.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l1",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l1",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/pages/lesson.html?path=professional-english&lesson=professional-english-m2-l1",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l1",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/results.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/portfolio.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 2927
+      }
+    },
+    {
+      "route": "pages/paths.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Career paths — CareerBridge",
+        "h1": [
+          "Find your next direction"
+        ],
+        "textLength": 2371,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/paths.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/path-details.html?id=data-analysis",
+        "http://127.0.0.1:8080/pages/path-details.html?id=data-analysis",
+        "http://127.0.0.1:8080/pages/path-details.html?id=ui-ux-design",
+        "http://127.0.0.1:8080/pages/path-details.html?id=ui-ux-design",
+        "http://127.0.0.1:8080/pages/path-details.html?id=digital-marketing",
+        "http://127.0.0.1:8080/pages/path-details.html?id=digital-marketing",
+        "http://127.0.0.1:8080/pages/path-details.html?id=it-support",
+        "http://127.0.0.1:8080/pages/path-details.html?id=it-support",
+        "http://127.0.0.1:8080/pages/path-details.html?id=project-management",
+        "http://127.0.0.1:8080/pages/path-details.html?id=project-management",
+        "http://127.0.0.1:8080/pages/path-details.html?id=business-administration",
+        "http://127.0.0.1:8080/pages/path-details.html?id=business-administration",
+        "http://127.0.0.1:8080/pages/path-details.html?id=translation",
+        "http://127.0.0.1:8080/pages/path-details.html?id=translation",
+        "http://127.0.0.1:8080/pages/path-details.html?id=human-resources",
+        "http://127.0.0.1:8080/pages/path-details.html?id=human-resources"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 2371
+      }
+    },
+    {
+      "route": "pages/path-details.html?id=web-development",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Web Development — CareerBridge",
+        "h1": [
+          "Web Development"
+        ],
+        "textLength": 2398,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l1",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m1-l1",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m1-l2",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m2-l1",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m2-l2",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l1",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l2",
+        "http://127.0.0.1:8080/pages/path-details.html?id=data-analysis",
+        "http://127.0.0.1:8080/pages/path-details.html?id=data-analysis",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 2398
+      }
+    },
+    {
+      "route": "pages/courses.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Course catalogue — CareerBridge",
+        "h1": [
+          "Course catalogue"
+        ],
+        "textLength": 2413,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/courses.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l1",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/pages/lesson.html?path=professional-english&lesson=professional-english-m2-l1",
+        "http://127.0.0.1:8080/pages/path-details.html?id=data-analysis",
+        "http://127.0.0.1:8080/pages/path-details.html?id=digital-marketing",
+        "http://127.0.0.1:8080/pages/path-details.html?id=translation",
+        "http://127.0.0.1:8080/pages/path-details.html?id=ui-ux-design",
+        "http://127.0.0.1:8080/pages/path-details.html?id=project-management",
+        "http://127.0.0.1:8080/pages/path-details.html?id=human-resources",
+        "http://127.0.0.1:8080/pages/path-details.html?id=it-support",
+        "http://127.0.0.1:8080/pages/path-details.html?id=business-administration"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 2413
+      }
+    },
+    {
+      "route": "pages/lesson.html?path=web-development",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "DOM & events — Web Development — CareerBridge",
+        "h1": [
+          "DOM & events"
+        ],
+        "textLength": 2926,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m1-l1",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m1-l2",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m2-l1",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m2-l2",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l1",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l2",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l2",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m2-l2",
+        "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l2"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 2926
+      }
+    },
+    {
+      "route": "pages/placement-test.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Skill assessment — CareerBridge",
+        "h1": [
+          "Find your starting point"
+        ],
+        "textLength": 713,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/placement-test.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 713
+      }
+    },
+    {
+      "route": "pages/results.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Assessment results — CareerBridge",
+        "h1": [],
+        "textLength": 153,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/results.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/placement-test.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 153
+      }
+    },
+    {
+      "route": "pages/portfolio.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "My portfolio — CareerBridge",
+        "h1": [
+          "Yasmine Benali"
+        ],
+        "textLength": 2140,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/portfolio.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "https://example.com/",
+        "https://example.com/",
+        "http://127.0.0.1:8080/pages/courses.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 2140
+      }
+    },
+    {
+      "route": "pages/cv-builder.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "CV builder — CareerBridge",
+        "h1": [
+          "Yasmine Benali"
+        ],
+        "textLength": 2862,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/cv-builder.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 2862
+      }
+    },
+    {
+      "route": "pages/profile.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Profile & settings — CareerBridge",
+        "h1": [
+          "Profile & settings"
+        ],
+        "textLength": 1824,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/profile.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/README.md"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 1824
+      }
+    },
+    {
+      "route": "pages/admin.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Admin demo — CareerBridge",
+        "h1": [
+          "Platform overview"
+        ],
+        "textLength": 1469,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/admin.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 1469
+      }
+    },
+    {
+      "route": "pages/instructor.html",
+      "errors": [],
+      "status": 200,
+      "desktop": {
+        "title": "Instructor demo — CareerBridge",
+        "h1": [
+          "Instructor overview"
+        ],
+        "textLength": 1483,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "brokenImages": [],
+        "emptyDynamic": []
+      },
+      "links": [
+        "http://127.0.0.1:8080/pages/instructor.html#main-content",
+        "http://127.0.0.1:8080/index.html",
+        "http://127.0.0.1:8080/pages/dashboard.html",
+        "http://127.0.0.1:8080/pages/paths.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/placement-test.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/cv-builder.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/admin.html",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/profile.html",
+        "http://127.0.0.1:8080/pages/portfolio.html",
+        "http://127.0.0.1:8080/pages/courses.html",
+        "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+        "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+        "http://127.0.0.1:8080/pages/path-details.html?id=data-analysis",
+        "http://127.0.0.1:8080/pages/path-details.html?id=ui-ux-design",
+        "http://127.0.0.1:8080/pages/instructor.html",
+        "http://127.0.0.1:8080/pages/instructor.html"
+      ],
+      "theme": {
+        "before": "light",
+        "after": "dark",
+        "saved": "dark",
+        "pass": true
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "textLength": 1483
+      }
+    }
+  ],
+  "linkChecks": [
+    {
+      "url": "http://127.0.0.1:8080/index.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/index.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/paths.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/courses.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/index.html#how-it-works",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/index.html#advantages",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/login.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/register.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/placement-test.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=web-development",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=data-analysis",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=professional-english",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/onboarding.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/lesson.html?path=web-development",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/portfolio.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/dashboard.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/cv-builder.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/index.html#faq",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/README.md",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/admin.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/login.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/register.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/onboarding.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/dashboard.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/profile.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/instructor.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/lesson.html?path=professional-english&lesson=professional-english-m2-l1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/results.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/paths.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=ui-ux-design",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=digital-marketing",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=it-support",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=project-management",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=business-administration",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=translation",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=human-resources",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/path-details.html?id=web-development#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m1-l1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m1-l2",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m2-l1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m2-l2",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/lesson.html?path=web-development&lesson=web-development-m3-l2",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/courses.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/lesson.html?path=web-development#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/placement-test.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/results.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/portfolio.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/cv-builder.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/profile.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/admin.html#main-content",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8080/pages/instructor.html#main-content",
+      "status": 200
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+DATA 60 lessons across 10 paths; 4 assessment banks
+PASS Catalogue data integrity: ten complete paths and four valid question banks
+PASS All four assessments: retake, perfect scoring, persistence and a zero-score calculation
+PASS Mobile keyboard menus, theme, skip link and reduced motion
+PASS Global search, account menu, notifications and modal focus management
+PASS Course tabs, no-result recovery, dashboard chart, activity and CSV report
+PASS Portfolio JSON exports and path copy, leave and re-enrol recovery
+PASS Admin/instructor keyboard tabs, filters, custom course and activity export
+PASS Password controls, remembered login, logout and onboarding skip draft
+
+RELEASE SUMMARY 8/8 passed

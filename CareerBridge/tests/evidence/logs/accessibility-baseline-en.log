@@ -1,0 +1,50 @@
+FILE index.html text=4225 overflow=false errors=0 theme=true
+FILE login.html text=685 overflow=false errors=0 theme=true
+FILE register.html text=939 overflow=false errors=0 theme=true
+FILE onboarding.html text=632 overflow=false errors=0 theme=true
+FILE pages/dashboard.html text=2927 overflow=false errors=0 theme=true
+FILE pages/paths.html text=2371 overflow=false errors=0 theme=true
+FILE pages/path-details.html?id=web-development text=2398 overflow=false errors=0 theme=true
+FILE pages/courses.html text=2413 overflow=false errors=0 theme=true
+FILE pages/lesson.html?path=web-development text=2926 overflow=false errors=0 theme=true
+FILE pages/placement-test.html text=713 overflow=false errors=0 theme=true
+FILE pages/results.html text=153 overflow=false errors=0 theme=true
+FILE pages/portfolio.html text=2140 overflow=false errors=0 theme=true
+FILE pages/cv-builder.html text=2862 overflow=false errors=0 theme=true
+FILE pages/profile.html text=1824 overflow=false errors=0 theme=true
+FILE pages/admin.html text=1469 overflow=false errors=0 theme=true
+FILE pages/instructor.html text=1483 overflow=false errors=0 theme=true
+AXE light index.html violations none
+AXE light login.html violations none
+AXE light register.html violations none
+AXE light onboarding.html violations none
+AXE light pages/dashboard.html violations none
+AXE light pages/paths.html violations none
+AXE light pages/path-details.html?id=web-development violations none
+AXE light pages/courses.html violations none
+AXE light pages/lesson.html?path=web-development violations none
+AXE light pages/placement-test.html violations none
+AXE light pages/results.html violations none
+AXE light pages/portfolio.html violations none
+AXE light pages/cv-builder.html violations none
+AXE light pages/profile.html violations none
+AXE light pages/admin.html violations none
+AXE light pages/instructor.html violations none
+AXE dark index.html violations none
+AXE dark login.html violations none
+AXE dark register.html violations none
+AXE dark onboarding.html violations none
+AXE dark pages/dashboard.html violations none
+AXE dark pages/paths.html violations none
+AXE dark pages/path-details.html?id=web-development violations none
+AXE dark pages/courses.html violations none
+AXE dark pages/lesson.html?path=web-development violations none
+AXE dark pages/placement-test.html violations none
+AXE dark pages/results.html violations none
+AXE dark pages/portfolio.html violations none
+AXE dark pages/cv-builder.html violations none
+AXE dark pages/profile.html violations none
+AXE dark pages/admin.html violations none
+AXE dark pages/instructor.html violations none
+
+AUDIT SUMMARY fileIssues=0 axePagesWithViolations=0

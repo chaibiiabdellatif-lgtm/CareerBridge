@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Catalogue data integrity: ten complete paths and four valid question banks",
+    "pass": true
+  },
+  {
+    "name": "All four assessments: retake, perfect scoring, persistence and a zero-score calculation",
+    "pass": true
+  },
+  {
+    "name": "Mobile keyboard menus, theme, skip link and reduced motion",
+    "pass": true
+  },
+  {
+    "name": "Global search, account menu, notifications and modal focus management",
+    "pass": true
+  },
+  {
+    "name": "Course tabs, no-result recovery, dashboard chart, activity and CSV report",
+    "pass": true
+  },
+  {
+    "name": "Portfolio JSON exports and path copy, leave and re-enrol recovery",
+    "pass": true
+  },
+  {
+    "name": "Admin/instructor keyboard tabs, filters, custom course and activity export",
+    "pass": true
+  },
+  {
+    "name": "Password controls, remembered login, logout and onboarding skip draft",
+    "pass": true
+  }
+]

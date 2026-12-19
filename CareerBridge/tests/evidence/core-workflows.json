@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Landing content, FAQ and global command search",
+    "pass": true
+  },
+  {
+    "name": "Simulated login validation, demo fill and session",
+    "pass": true
+  },
+  {
+    "name": "Registration, password non-persistence and full onboarding",
+    "pass": true
+  },
+  {
+    "name": "Path search, filters, sorting, enrolment and saved persistence",
+    "pass": true
+  },
+  {
+    "name": "Path details accordion, syllabus download and course tabs",
+    "pass": true
+  },
+  {
+    "name": "Lesson requirements, quiz scoring, completion and reload persistence",
+    "pass": true
+  },
+  {
+    "name": "Placement navigation, perfect score, result download, retake and unanswered submit",
+    "pass": true
+  },
+  {
+    "name": "Notifications and mobile navigation controls",
+    "pass": true
+  }
+]

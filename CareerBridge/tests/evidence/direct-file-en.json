@@ -1,0 +1,258 @@
+[
+  {
+    "route": "index.html",
+    "errors": [],
+    "info": {
+      "title": "CareerBridge — Your degree is a starting point",
+      "text": 4225,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "login.html",
+    "errors": [],
+    "info": {
+      "title": "Log in — CareerBridge",
+      "text": 685,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "register.html",
+    "errors": [],
+    "info": {
+      "title": "Create your demo profile — CareerBridge",
+      "text": 939,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "onboarding.html",
+    "errors": [],
+    "info": {
+      "title": "Student onboarding — CareerBridge",
+      "text": 632,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/dashboard.html",
+    "errors": [],
+    "info": {
+      "title": "Student dashboard — CareerBridge",
+      "text": 2927,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/paths.html",
+    "errors": [],
+    "info": {
+      "title": "Career paths — CareerBridge",
+      "text": 2371,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/path-details.html?id=web-development",
+    "errors": [],
+    "info": {
+      "title": "Web Development — CareerBridge",
+      "text": 2398,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/courses.html",
+    "errors": [],
+    "info": {
+      "title": "Course catalogue — CareerBridge",
+      "text": 2413,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/lesson.html?path=web-development",
+    "errors": [],
+    "info": {
+      "title": "DOM & events — Web Development — CareerBridge",
+      "text": 2926,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/placement-test.html",
+    "errors": [],
+    "info": {
+      "title": "Skill assessment — CareerBridge",
+      "text": 713,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/results.html",
+    "errors": [],
+    "info": {
+      "title": "Assessment results — CareerBridge",
+      "text": 153,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/portfolio.html",
+    "errors": [],
+    "info": {
+      "title": "My portfolio — CareerBridge",
+      "text": 2140,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/cv-builder.html",
+    "errors": [],
+    "info": {
+      "title": "CV builder — CareerBridge",
+      "text": 2862,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/profile.html",
+    "errors": [],
+    "info": {
+      "title": "Profile & settings — CareerBridge",
+      "text": 1824,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/admin.html",
+    "errors": [],
+    "info": {
+      "title": "Admin demo — CareerBridge",
+      "text": 1469,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "dark",
+      "saved": "dark",
+      "pass": true
+    }
+  },
+  {
+    "route": "pages/instructor.html",
+    "errors": [],
+    "info": {
+      "title": "Instructor demo — CareerBridge",
+      "text": 1483,
+      "overflow": false,
+      "brokenImages": [],
+      "empty": []
+    },
+    "theme": {
+      "theme": "light",
+      "saved": "light",
+      "pass": true
+    }
+  }
+]

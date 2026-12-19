@@ -1,0 +1,150 @@
+{
+  "paths": [
+    {
+      "id": "web-development",
+      "title": "Web Development",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    },
+    {
+      "id": "data-analysis",
+      "title": "Data Analysis",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    },
+    {
+      "id": "digital-marketing",
+      "title": "Digital Marketing",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    },
+    {
+      "id": "translation",
+      "title": "Translation & Localisation",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    },
+    {
+      "id": "professional-english",
+      "title": "Professional English",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    },
+    {
+      "id": "ui-ux-design",
+      "title": "UI/UX Design",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    },
+    {
+      "id": "project-management",
+      "title": "Project Management",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    },
+    {
+      "id": "human-resources",
+      "title": "Human Resources",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    },
+    {
+      "id": "it-support",
+      "title": "IT Support",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    },
+    {
+      "id": "business-administration",
+      "title": "Business Administration",
+      "modules": 3,
+      "lessons": 6,
+      "outcomes": 4,
+      "skills": 5,
+      "careers": 3,
+      "deliverables": 3,
+      "valid": true
+    }
+  ],
+  "assessments": [
+    {
+      "id": "English",
+      "title": "Professional English",
+      "questions": 5,
+      "valid": true
+    },
+    {
+      "id": "Programming",
+      "title": "Programming Foundations",
+      "questions": 5,
+      "valid": true
+    },
+    {
+      "id": "Digital Literacy",
+      "title": "Digital Literacy",
+      "questions": 5,
+      "valid": true
+    },
+    {
+      "id": "Marketing",
+      "title": "Marketing Fundamentals",
+      "questions": 5,
+      "valid": true
+    }
+  ],
+  "categories": [
+    "All",
+    "Development",
+    "Data",
+    "Marketing",
+    "Languages",
+    "Design",
+    "Business",
+    "IT"
+  ]
+}

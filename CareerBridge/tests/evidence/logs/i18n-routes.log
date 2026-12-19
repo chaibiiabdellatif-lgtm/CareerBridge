@@ -1,0 +1,21 @@
+index.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+login.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+register.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+onboarding.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/dashboard.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/paths.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/path-details.html?id=web-development dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/courses.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/lesson.html?path=web-development dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/placement-test.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/results.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/portfolio.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/cv-builder.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/profile.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/admin.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+pages/instructor.html dir=rtl switch=1 overflow=false/false mobileSwitch=1 errors=0 untranslated=0
+
+SUMMARY routes=16 uniqueUntranslated=0 errors=0 overflow=0
+
+First untranslated items:
+

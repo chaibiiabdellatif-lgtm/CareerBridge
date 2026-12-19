@@ -1,0 +1,2089 @@
+{
+  "results": [
+    {
+      "route": "index.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "CareerBridge — شهادتك الجامعية نقطة بداية"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "hero-orbit",
+            "left": -16,
+            "right": 406
+          }
+        ]
+      }
+    },
+    {
+      "route": "login.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "تسجيل الدخول — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": []
+      }
+    },
+    {
+      "route": "register.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "أنشئ ملفك التجريبي — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": []
+      }
+    },
+    {
+      "route": "onboarding.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "تهيئة الطالب — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": []
+      }
+    },
+    {
+      "route": "pages/dashboard.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "لوحة تحكم الطالب — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link active",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/paths.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "المسارات المهنية — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link active",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/path-details.html?id=web-development",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "تطوير الويب — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link active",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/courses.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "دليل الدورات — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link active",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/lesson.html?path=web-development",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "DOM والأحداث — تطوير الويب — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link active",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/placement-test.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "تقييم المهارات — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/results.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "نتائج التقييم — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link active",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/portfolio.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "ملف أعمالي — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/cv-builder.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "منشئ السيرة الذاتية — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/profile.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "الملف الشخصي والإعدادات — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/admin.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "عرض الإدارة — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    },
+    {
+      "route": "pages/instructor.html",
+      "errors": [],
+      "desktop": {
+        "lang": "ar",
+        "dir": "rtl",
+        "ready": "true",
+        "language": "ar",
+        "switches": 1,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "title": "عرض المدرب — CareerBridge"
+      },
+      "mobile": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "dir": "rtl",
+        "lang": "ar",
+        "switches": 1,
+        "offenders": [
+          {
+            "tag": "A",
+            "id": "",
+            "className": "brand ",
+            "left": 429,
+            "right": 636
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "className": "",
+            "left": 601,
+            "right": 636
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 492,
+            "right": 590
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 541,
+            "right": 590
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "className": "sidebar-label",
+            "left": 432,
+            "right": 633
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "className": "sidebar-nav",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 622
+          },
+          {
+            "tag": "rect",
+            "id": "",
+            "className": "",
+            "left": 625,
+            "right": 631
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 537,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 616,
+            "right": 631
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": 621,
+            "right": 626
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "className": "",
+            "left": 495,
+            "right": 603
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "className": "sidebar-link ",
+            "left": 420,
+            "right": 645
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": 614,
+            "right": 633
+          }
+        ]
+      }
+    }
+  ],
+  "untranslated": []
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore ten faculty-independent CareerBridge learning paths with search, filters, sorting and enrolment.">
+  <meta name="theme-color" content="#0b1633"><title>Career paths — CareerBridge</title>
+  <link rel="icon" href="../assets/images/careerbridge-mark.svg" type="image/svg+xml"><script src="../js/theme.js"></script>
+  <script src="../js/i18n.js"></script>
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/dashboard.css"><link rel="stylesheet" href="../css/pages.css"><link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/rtl.css">
+  <script defer src="../js/i18n-translations.js"></script><script defer src="../js/storage.js"></script><script defer src="../js/data.js"></script><script defer src="../js/app.js"></script><script defer src="../js/navigation.js"></script><script defer src="../js/paths.js"></script>
+  <script defer src="../js/i18n-app.js"></script>
+</head>
+<body class="app-body" data-layout="app" data-root="../" data-page="paths">
+  <div id="app-header"></div>
+  <main id="main-content" tabindex="-1" class="app-main"><div class="app-container">
+    <div class="page-heading"><div><span class="eyebrow">Open to every faculty</span><h1>Find your next direction</h1><p>Compare ten guided paths, save your shortlist and enrol when you’re ready. Your original faculty never limits your options.</p></div><div class="page-heading-actions"><a class="btn btn-secondary" href="placement-test.html"><span data-icon="target" data-icon-class="icon-sm"></span>Assess my level</a><a class="btn btn-primary" href="dashboard.html">My dashboard<span data-icon="arrow-right" data-icon-class="icon-sm"></span></a></div></div>
+    <div class="notice mb-3"><span data-icon="info" data-icon-class="icon-sm"></span><div><strong>Exploration, not restriction.</strong> Faculty guides recommendations. Every path—including technical, creative and business options—remains available to you.</div></div>
+    <section aria-label="Path filters"><div class="filter-bar"><div class="search-box"><span data-icon="search" data-icon-class="icon-sm"></span><input class="input" id="path-search" type="search" placeholder="Search paths or skills…" aria-label="Search career paths"></div><select class="select" id="path-level" aria-label="Filter by difficulty"><option>All levels</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select><select class="select" id="path-sort" aria-label="Sort career paths"><option value="featured">Sort: Featured</option><option value="title">Sort: Title A–Z</option><option value="rating">Sort: Highest rated</option><option value="students">Sort: Most popular</option><option value="duration">Sort: Shortest first</option></select><button class="btn btn-secondary" id="reset-path-filters" type="button"><span data-icon="refresh" data-icon-class="icon-sm"></span>Reset</button></div><div class="filter-chips mt-3" id="path-category-chips" role="group" aria-label="Filter by category"></div></section>
+    <div class="results-toolbar"><span id="paths-result-count" role="status">Loading paths…</span><span>Category: <strong class="soft" id="paths-active-filter">All categories</strong></span></div>
+    <section class="catalog-grid catalog-layout" id="paths-grid" aria-label="Career path results"></section>
+  </div></main>
+</body>
+</html>

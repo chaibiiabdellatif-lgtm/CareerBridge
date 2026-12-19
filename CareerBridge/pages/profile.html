@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Edit your CareerBridge local demo profile, preferences, privacy and browser data.">
+  <meta name="theme-color" content="#0b1633"><title>Profile & settings — CareerBridge</title>
+  <link rel="icon" href="../assets/images/careerbridge-mark.svg" type="image/svg+xml"><script src="../js/theme.js"></script>
+  <script src="../js/i18n.js"></script>
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/dashboard.css"><link rel="stylesheet" href="../css/pages.css"><link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/rtl.css">
+  <script defer src="../js/i18n-translations.js"></script><script defer src="../js/storage.js"></script><script defer src="../js/data.js"></script><script defer src="../js/app.js"></script><script defer src="../js/navigation.js"></script><script defer src="../js/auth-demo.js"></script>
+  <script defer src="../js/i18n-app.js"></script>
+</head>
+<body class="app-body" data-layout="app" data-root="../" data-page="profile">
+  <div id="app-header"></div>
+  <main id="main-content" tabindex="-1" class="app-main"><div class="app-container">
+    <div class="page-heading"><div><span class="eyebrow">Your local identity</span><h1>Profile & settings</h1><p>Keep your information accurate, control demo preferences and understand exactly what this browser stores.</p></div></div>
+    <div class="notice notice-warning mb-3"><span data-icon="shield" data-icon-class="icon-sm"></span><div><strong>Static demo—not account security.</strong> Profile data is editable local content. No password is stored, and LocalStorage must never be treated as production privacy or authorization.</div></div>
+    <div class="profile-layout">
+      <aside class="profile-summary"><span class="avatar avatar-xl avatar-blue" id="profile-avatar">YB</span><h2 id="profile-display-name" data-user-name dir="auto">Yasmine Benali</h2><p data-user-email>yasmine@example.com</p><span class="badge badge-blue" data-user-faculty>Faculty of Languages</span><div class="profile-completion"><div id="profile-completion-ring"></div><p class="tiny muted" id="profile-completion-text">Calculating completeness…</p></div><div class="meta"><span><span data-icon="map-pin" data-icon-class="icon-sm"></span>Local profile</span><span><span data-icon="save" data-icon-class="icon-sm"></span>Auto demo data</span></div><a class="btn btn-secondary btn-sm w-full mt-3" href="portfolio.html">Open my portfolio</a></aside>
+      <div>
+        <form id="profile-form" novalidate>
+          <section class="form-section"><div class="form-section-head"><h2>Personal information</h2><p>This information personalises your local dashboard and portfolio</p></div><div class="form-grid">
+            <div class="field"><label for="profile-name">Full name *</label><input class="input" id="profile-name" name="name" required minlength="2" autocomplete="name"><span class="field-error"></span></div>
+            <div class="field"><label for="profile-email">Email address *</label><input class="input" id="profile-email" name="email" type="email" required autocomplete="email"><span class="field-error"></span></div>
+            <div class="field"><label for="profile-phone">Phone</label><input class="input" id="profile-phone" name="phone" type="tel" autocomplete="tel"></div>
+            <div class="field"><label for="profile-location">Location</label><input class="input" id="profile-location" name="location" autocomplete="address-level2"></div>
+            <div class="field span-2"><label for="profile-website">Portfolio / website</label><input class="input" id="profile-website" name="website" type="url" placeholder="https://example.com"><span class="field-hint">Use a complete http:// or https:// URL.</span><span class="field-error"></span></div>
+            <div class="field span-2"><label for="profile-bio">Professional introduction</label><textarea class="textarea" id="profile-bio" name="bio" rows="4" maxlength="900"></textarea></div>
+          </div></section>
+          <section class="form-section"><div class="form-section-head"><h2>University & direction</h2><p>Context guides recommendations; it never restricts path access</p></div><div class="form-grid">
+            <div class="field span-2"><label for="profile-university">University</label><input class="input" id="profile-university" name="university"></div>
+            <div class="field"><label for="profile-faculty">Faculty</label><select class="select" id="profile-faculty" name="faculty"><option>Faculty of Languages</option><option>Faculty of Informatics</option><option>Faculty of Business</option><option>Faculty of Engineering</option><option>Faculty of Social Sciences</option><option>Other / independent learner</option></select></div>
+            <div class="field"><label for="profile-speciality">Speciality</label><input class="input" id="profile-speciality" name="speciality"></div>
+            <div class="field"><label for="profile-year">Expected graduation year</label><input class="input" id="profile-year" name="graduationYear" type="number" min="2024" max="2040"></div>
+            <div class="field span-2"><label for="profile-goal">Career learning goal</label><textarea class="textarea" id="profile-goal" name="goal" rows="3"></textarea></div>
+          </div><span class="field-label">Career interests</span><div class="interest-grid mt-2">
+            <label class="interest-option"><input type="checkbox" name="interests" value="Web Development"><span data-icon="code"></span><span><strong>Web Development</strong></span></label>
+            <label class="interest-option"><input type="checkbox" name="interests" value="Data Analysis"><span data-icon="database"></span><span><strong>Data Analysis</strong></span></label>
+            <label class="interest-option"><input type="checkbox" name="interests" value="Digital Marketing"><span data-icon="megaphone"></span><span><strong>Digital Marketing</strong></span></label>
+            <label class="interest-option"><input type="checkbox" name="interests" value="Professional English"><span data-icon="message"></span><span><strong>Professional English</strong></span></label>
+            <label class="interest-option"><input type="checkbox" name="interests" value="UI/UX Design"><span data-icon="pen-tool"></span><span><strong>UI/UX Design</strong></span></label>
+            <label class="interest-option"><input type="checkbox" name="interests" value="Project Management"><span data-icon="clipboard"></span><span><strong>Project Management</strong></span></label>
+          </div><button class="btn btn-primary mt-3" type="submit"><span data-icon="save" data-icon-class="icon-sm"></span>Save profile</button></section>
+        </form>
+        <form class="form-section" id="preferences-form"><div class="form-section-head"><h2>Experience preferences</h2><p>Saved locally; no email is actually sent</p></div><div class="field"><label for="profile-theme">Colour theme</label><select class="select" id="profile-theme" name="theme"><option value="light">Light mode</option><option value="dark">Dark mode</option></select></div><div class="setting-row"><div><strong>Demo product updates</strong><small>Store the preference only; no messages are sent.</small></div><label class="switch"><input type="checkbox" name="emailUpdates" aria-label="Demo product updates"><span></span></label></div><div class="setting-row"><div><strong>Project feedback notices</strong><small>Show feedback events in local notifications.</small></div><label class="switch"><input type="checkbox" name="projectFeedback" aria-label="Project feedback notices"><span></span></label></div><div class="setting-row"><div><strong>Weekly digest preference</strong><small>A simulated digest setting for interface evaluation.</small></div><label class="switch"><input type="checkbox" name="weeklyDigest" aria-label="Weekly digest preference"><span></span></label></div><div class="setting-row"><div><strong>Simulate public portfolio</strong><small>Private is recommended. This does not host or secure a public page.</small></div><label class="switch"><input type="checkbox" id="profile-visibility" aria-label="Simulate public portfolio"><span></span></label></div><button class="btn btn-secondary mt-3" type="submit">Save preferences</button></form>
+        <section class="form-section"><div class="form-section-head"><h2>Your browser data</h2><p>Export a readable copy or restore the original pre-filled demonstration</p></div><div class="button-row"><button class="btn btn-secondary" id="export-data" type="button"><span data-icon="download" data-icon-class="icon-sm"></span>Export local JSON</button><a class="btn btn-ghost" href="../README.md">Read storage documentation</a></div></section>
+        <section class="form-section danger-zone"><div class="card-head"><div><h3>Reset demonstration data</h3><p>Remove local edits, progress, portfolio items, CV content and registered demo profiles.</p></div></div><button class="btn btn-danger" id="reset-demo" type="button"><span data-icon="trash" data-icon-class="icon-sm"></span>Reset everything</button></section>
+      </div>
+    </div>
+  </div></main>
+</body>
+</html>

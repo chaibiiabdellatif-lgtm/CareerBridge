@@ -1,0 +1,126 @@
+/* Arabic/right-to-left presentation. Load after the responsive and print styles. */
+html.cb-i18n-loading body { opacity: 0 !important; }
+html[dir="rtl"] body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+html[dir="rtl"] .icon-arrow-right,
+html[dir="rtl"] .icon-arrow-left,
+html[dir="rtl"] .icon-arrow-up-right,
+html[dir="rtl"] .icon-chevron-right,
+html[dir="rtl"] .icon-chevron-left,
+html[dir="rtl"] .icon-external,
+html[dir="rtl"] .icon-logout,
+html[dir="rtl"] .icon-send { transform: scaleX(-1); }
+html[dir="rtl"] .text-right { text-align: left; }
+html[dir="rtl"] .skip-link { left: auto; right: 16px; }
+html[dir="rtl"] .navbar .brand { margin-right: 0; margin-left: auto; }
+html[dir="rtl"] .language-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; }
+html[dir="rtl"] .language-toggle [data-language-label],
+html[dir="ltr"] .language-toggle [data-language-label] { font-family: inherit; }
+
+html[dir="rtl"] .app-sidebar { inset: 0 0 0 auto; border-right: 0; border-left: 1px solid var(--border); }
+html[dir="rtl"] .sidebar-link.active::before { left: auto; right: -16px; border-radius: 3px 0 0 3px; }
+html[dir="rtl"] .sidebar-link .nav-count,
+html[dir="rtl"] .app-search kbd,
+html[dir="rtl"] .command-result > .icon { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .sidebar-demo-card::after { right: auto; left: -40px; }
+html[dir="rtl"] .app-topbar { right: 0; left: var(--sidebar); }
+html[dir="rtl"] .app-topbar-title { margin-right: 0; margin-left: auto; }
+html[dir="rtl"] .app-main { margin-left: 0; margin-right: var(--sidebar); }
+html[dir="rtl"] .notification-trigger.has-unread::after { right: auto; left: 8px; }
+html[dir="rtl"] .app-search { text-align: right; }
+
+html[dir="rtl"] .search-box .icon,
+html[dir="rtl"] .input-icon > .icon { left: auto; right: 13px; }
+html[dir="rtl"] .search-box .input { padding-left: 12px; padding-right: 41px; }
+html[dir="rtl"] .input-icon > .input { padding-left: 12px; padding-right: 42px; }
+html[dir="rtl"] .input-icon .password-toggle { right: auto; left: 5px; }
+html[dir="rtl"] .select { padding-right: 12px; padding-left: 38px; background-position: left 12px center; }
+html[dir="rtl"] .table { text-align: right; }
+html[dir="rtl"] .dropdown-menu { right: auto; left: 0; }
+html[dir="rtl"] .dropdown-menu a,
+html[dir="rtl"] .dropdown-menu button,
+html[dir="rtl"] .notification-item,
+html[dir="rtl"] .accordion-trigger,
+html[dir="rtl"] .quiz-option,
+html[dir="rtl"] .submission-item,
+html[dir="rtl"] .test-option { text-align: right; }
+html[dir="rtl"] .toast-region,
+html[dir="rtl"] .notification-panel { right: auto; left: 22px; }
+html[dir="rtl"] .skill-row > span:last-child { text-align: left; }
+html[dir="rtl"] .course-card-banner .path-icon { left: auto; right: 20px; }
+html[dir="rtl"] .course-card-banner .badge { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .course-card-banner::after { right: auto; left: -45px; }
+html[dir="rtl"] .accordion-content ul,
+html[dir="rtl"] .project-brief ul,
+html[dir="rtl"] .lesson-article ul { padding-left: 0; padding-right: 18px; }
+html[dir="rtl"] .switch span::after { left: auto; right: 3px; }
+html[dir="rtl"] .switch input:checked + span::after { transform: translateX(-18px); }
+
+html[dir="rtl"] .hero::before { right: auto; left: -230px; }
+html[dir="rtl"] .avatar-stack { padding-left: 0; padding-right: 8px; }
+html[dir="rtl"] .avatar-stack .avatar { margin-left: 0; margin-right: -8px; }
+html[dir="rtl"] .hero-window-title { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .float-card-one { right: auto; left: -12px; }
+html[dir="rtl"] .float-card-two { left: auto; right: -18px; }
+html[dir="rtl"] .hero-lesson-row .badge[style] { margin-left: 0 !important; margin-right: auto !important; }
+html[dir="rtl"] .stat-item { border-right: 0; border-left: 1px solid rgba(255,255,255,.1); }
+html[dir="rtl"] .faq-item summary::after { right: auto; left: 6px; }
+html[dir="rtl"] .cta-panel::before { left: auto; right: -160px; }
+html[dir="rtl"] .cta-panel::after { right: auto; left: -180px; }
+html[dir="rtl"] .auth-panel { border-right: 0 !important; border-left: 1px solid var(--border); }
+html[dir="rtl"] .auth-panel-orbit { left: auto; right: -100px; }
+html[dir="rtl"] .welcome-panel::after,
+html[dir="rtl"] .path-hero::after { right: auto; left: -90px; }
+html[dir="rtl"] .continue-card::after { right: auto; left: -70px; }
+html[dir="rtl"] .welcome-progress { padding-right: 0; padding-left: 20px; }
+html[dir="rtl"] .lesson-article blockquote { border-left: 0; border-right: 3px solid var(--blue); border-radius: 10px 0 0 10px; }
+html[dir="rtl"] .cv-repeat-item .btn { right: auto; left: 8px; }
+html[dir="rtl"] .cv-repeat-item .field { padding-right: 0; padding-left: 20px; }
+html[dir="rtl"] .compare-tray { right: calc(var(--sidebar) + 22px); left: 22px; margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .onboarding-step::before { right: -50%; left: 50%; }
+html[dir="rtl"] .onboarding-step:first-child::before { display: none; }
+html[dir="rtl"] .onboarding-step:last-child::before { display: block; }
+
+/* Keep code, URLs, email addresses and technical identifiers left-to-right. */
+html[dir="rtl"] .mono,
+html[dir="rtl"] .code-block,
+html[dir="rtl"] input[type="email"],
+html[dir="rtl"] input[type="url"],
+html[dir="rtl"] input[type="tel"] { direction: ltr; text-align: left; }
+html[dir="rtl"] .code-block { text-align: left; }
+html[dir="rtl"] .input-icon:has(input[type="email"]) > .icon,
+html[dir="rtl"] .input-icon:has(input[type="url"]) > .icon { right: auto; left: 13px; }
+html[dir="rtl"] .input-icon:has(input[type="email"]) > .input,
+html[dir="rtl"] .input-icon:has(input[type="url"]) > .input { padding-right: 12px; padding-left: 42px; }
+
+@media (max-width: 1200px) {
+  html[dir="rtl"] .float-card-one { left: 0; }
+  html[dir="rtl"] .float-card-two { right: 0; }
+}
+@media (max-width: 860px) {
+  html[dir="rtl"] .navbar > .nav-actions { margin-left: 0; margin-right: auto; }
+  html[dir="rtl"] .navbar > .nav-actions .language-toggle { display: inline-flex; }
+  html[dir="rtl"] .mobile-menu a,
+  html[dir="rtl"] .mobile-menu button { text-align: right; }
+  html[dir="rtl"] .app-sidebar { transform: translateX(105%); }
+  html[dir="rtl"] .app-body.sidebar-open .app-sidebar { transform: translateX(0); }
+  html[dir="rtl"] .app-topbar { right: 0; left: 0; }
+  html[dir="rtl"] .app-main { margin-right: 0; }
+  html[dir="rtl"] .app-topbar-actions { margin-left: 0; margin-right: auto; }
+  html[dir="rtl"] .welcome-progress { padding-left: 0; }
+  html[dir="rtl"] .notification-panel { right: auto; left: 12px; }
+  html[dir="rtl"] .toast-region { right: auto; left: 12px; }
+}
+@media (max-width: 640px) {
+  html[dir="rtl"] .language-toggle { width: 38px; min-width: 38px; padding: 0; }
+  html[dir="rtl"] .language-toggle [data-language-label],
+  html[dir="ltr"] .language-toggle [data-language-label] { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  html[dir="rtl"] .hero-note { text-align: right; }
+  html[dir="rtl"] .float-card-one { right: auto; left: -4px; }
+  html[dir="rtl"] .float-card-two { left: auto; right: -4px; }
+  html[dir="rtl"] .trust-items { text-align: right; }
+  html[dir="rtl"] .stat-item:nth-child(2) { border-left: 0; }
+  html[dir="rtl"] .compare-tray { right: 12px; left: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.cb-i18n-loading body { transition: none; }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Connected learning orbit illustration</title>
+  <desc id="desc">Abstract layered rings connecting education, skills and career growth.</desc>
+  <defs>
+    <linearGradient id="a" x1="90" y1="70" x2="550" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="b" x1="180" y1="120" x2="460" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#93C5FD" stop-opacity=".05"/></linearGradient>
+    <radialGradient id="c"><stop stop-color="#3B82F6" stop-opacity=".28"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+    <filter id="d" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <circle cx="320" cy="320" r="280" fill="url(#c)"/>
+  <circle cx="320" cy="320" r="210" stroke="url(#a)" stroke-opacity=".22"/>
+  <ellipse cx="320" cy="320" rx="275" ry="128" transform="rotate(-28 320 320)" stroke="url(#a)" stroke-width="2" stroke-opacity=".55"/>
+  <ellipse cx="320" cy="320" rx="275" ry="128" transform="rotate(38 320 320)" stroke="url(#a)" stroke-width="2" stroke-opacity=".32"/>
+  <path d="M320 134 471 221v174L320 482 169 395V221l151-87Z" fill="url(#b)" fill-opacity=".08" stroke="url(#a)" stroke-width="2"/>
+  <path d="m320 134 151 261-151 87-151-87 151-261Z" fill="url(#a)" fill-opacity=".07"/>
+  <path d="m169 221 151 87 151-87M320 308v174" stroke="url(#a)" stroke-opacity=".65" stroke-width="2"/>
+  <circle cx="320" cy="134" r="12" fill="#0B1633" stroke="#67E8F9" stroke-width="4"/>
+  <circle cx="471" cy="221" r="12" fill="#0B1633" stroke="#60A5FA" stroke-width="4"/>
+  <circle cx="169" cy="395" r="12" fill="#0B1633" stroke="#A78BFA" stroke-width="4"/>
+  <circle cx="320" cy="308" r="38" fill="url(#a)" fill-opacity=".2" filter="url(#d)"/>
+  <circle cx="320" cy="308" r="15" fill="url(#a)"/>
+  <circle cx="320" cy="308" r="6" fill="white"/>
+</svg>

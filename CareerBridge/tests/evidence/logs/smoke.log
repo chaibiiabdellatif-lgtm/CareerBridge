@@ -1,0 +1,18 @@
+index.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+login.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+register.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+onboarding.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/dashboard.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/paths.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/path-details.html?id=web-development status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/courses.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/lesson.html?path=web-development status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/placement-test.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/results.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/portfolio.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/cv-builder.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/profile.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/admin.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+pages/instructor.html status=200 desktopOverflow=false mobileOverflow=false errors=0 theme=true
+
+SUMMARY routes=16 links=52 routesWithIssues=0

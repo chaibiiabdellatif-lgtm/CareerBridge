@@ -1,0 +1,486 @@
+[
+  {
+    "scenario": "Mobile public menu",
+    "route": "index.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 71
+      }
+    ]
+  },
+  {
+    "scenario": "Mobile public menu",
+    "route": "index.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 71
+      }
+    ]
+  },
+  {
+    "scenario": "Mobile application sidebar",
+    "route": "pages/dashboard.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 55
+      }
+    ]
+  },
+  {
+    "scenario": "Mobile application sidebar",
+    "route": "pages/dashboard.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 57
+      }
+    ]
+  },
+  {
+    "scenario": "Login validation errors",
+    "route": "login.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "scenario": "Login validation errors",
+    "route": "login.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 11
+      }
+    ]
+  },
+  {
+    "scenario": "Registration validation errors",
+    "route": "register.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 12
+      }
+    ]
+  },
+  {
+    "scenario": "Registration validation errors",
+    "route": "register.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 12
+      }
+    ]
+  },
+  {
+    "scenario": "Onboarding final step and completed indicators",
+    "route": "onboarding.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "scenario": "Onboarding final step and completed indicators",
+    "route": "onboarding.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "scenario": "Placement selected answer and question navigation",
+    "route": "pages/placement-test.html?skill=Programming&retake=1",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 8
+      }
+    ]
+  },
+  {
+    "scenario": "Placement selected answer and question navigation",
+    "route": "pages/placement-test.html?skill=Programming&retake=1",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 8
+      }
+    ]
+  },
+  {
+    "scenario": "Lesson quiz feedback and retake state",
+    "route": "pages/lesson.html?path=web-development",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 8
+      }
+    ]
+  },
+  {
+    "scenario": "Lesson quiz feedback and retake state",
+    "route": "pages/lesson.html?path=web-development",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 8
+      }
+    ]
+  },
+  {
+    "scenario": "Portfolio project dialog",
+    "route": "pages/portfolio.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 35
+      }
+    ]
+  },
+  {
+    "scenario": "Portfolio project dialog",
+    "route": "pages/portfolio.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 35
+      }
+    ]
+  },
+  {
+    "scenario": "Portfolio public preview dialog",
+    "route": "pages/portfolio.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 40
+      }
+    ]
+  },
+  {
+    "scenario": "Portfolio public preview dialog",
+    "route": "pages/portfolio.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 41
+      }
+    ]
+  },
+  {
+    "scenario": "CV compact template and new repeatable fields",
+    "route": "pages/cv-builder.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 16
+      }
+    ]
+  },
+  {
+    "scenario": "CV compact template and new repeatable fields",
+    "route": "pages/cv-builder.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 16
+      }
+    ]
+  },
+  {
+    "scenario": "CV print media layout",
+    "route": "pages/cv-builder.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "scenario": "CV print media layout",
+    "route": "pages/cv-builder.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "scenario": "Admin users table and add-user dialog",
+    "route": "pages/admin.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 34
+      }
+    ]
+  },
+  {
+    "scenario": "Admin users table and add-user dialog",
+    "route": "pages/admin.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 34
+      }
+    ]
+  },
+  {
+    "scenario": "Admin course management table",
+    "route": "pages/admin.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 8
+      }
+    ]
+  },
+  {
+    "scenario": "Admin course management table",
+    "route": "pages/admin.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 8
+      }
+    ]
+  },
+  {
+    "scenario": "Instructor structured submission review",
+    "route": "pages/instructor.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 7
+      }
+    ]
+  },
+  {
+    "scenario": "Instructor structured submission review",
+    "route": "pages/instructor.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 7
+      }
+    ]
+  },
+  {
+    "scenario": "Instructor student progress table",
+    "route": "pages/instructor.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "scenario": "Instructor student progress table",
+    "route": "pages/instructor.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 13
+      }
+    ]
+  },
+  {
+    "scenario": "Dashboard activity dialog and four-week chart",
+    "route": "pages/dashboard.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 70
+      }
+    ]
+  },
+  {
+    "scenario": "Dashboard activity dialog and four-week chart",
+    "route": "pages/dashboard.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 72
+      }
+    ]
+  },
+  {
+    "scenario": "Path accordion, saved control and hover link",
+    "route": "pages/path-details.html?id=web-development",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 43
+      }
+    ]
+  },
+  {
+    "scenario": "Path accordion, saved control and hover link",
+    "route": "pages/path-details.html?id=web-development",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 45
+      }
+    ]
+  },
+  {
+    "scenario": "Global search empty state",
+    "route": "pages/dashboard.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 73
+      }
+    ]
+  },
+  {
+    "scenario": "Global search empty state",
+    "route": "pages/dashboard.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 75
+      }
+    ]
+  },
+  {
+    "scenario": "Notifications disclosure",
+    "route": "pages/dashboard.html",
+    "theme": "light",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 57
+      }
+    ]
+  },
+  {
+    "scenario": "Notifications disclosure",
+    "route": "pages/dashboard.html",
+    "theme": "dark",
+    "errors": [],
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 59
+      }
+    ]
+  }
+]
